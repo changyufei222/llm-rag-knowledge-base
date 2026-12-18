@@ -1,0 +1,20 @@
+[
+  {
+    "query": "What is reported about the interaction between KLK7 and CDSN?",
+    "engine": "direct",
+    "answer_mode": "openai",
+    "record_type": "csv",
+    "include_reasoning_steps": true,
+    "enable_prompt_compression": true,
+    "enable_online_quality_monitoring": true
+  },
+  {
+    "query": "What is reported about the interaction between KLK7 and CDSN?",
+    "engine": "direct",
+    "answer_mode": "openai",
+    "record_type": "csv",
+    "include_reasoning_steps": true,
+    "enable_prompt_compression": true,
+    "enable_online_quality_monitoring": true
+  }
+]

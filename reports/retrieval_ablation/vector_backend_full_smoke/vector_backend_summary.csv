@@ -1,0 +1,3 @@
+backend,rows,ok_rows,errors,chunk_hit_rate,source_hit_rate,avg_latency_ms
+pgvector,150,150,0,0.16,0.82,111.59
+milvus,150,150,0,0.04,1.0,1034.9

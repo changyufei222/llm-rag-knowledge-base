@@ -1,0 +1,20 @@
+{
+  "eval_pack": "data/eval_packs/semantic_abstract_eval_pack.jsonl",
+  "top_k": 5,
+  "max_rows": 150,
+  "pgvector": {
+    "table": "rag_documents_bge_m3",
+    "embedding_provider": "local_hash"
+  },
+  "milvus": {
+    "available": true,
+    "uri_configured": true,
+    "mode": "milvus_lite",
+    "collection": {
+      "ok": true,
+      "created": false,
+      "record_count": 3992,
+      "mode": "milvus_lite"
+    }
+  }
+}

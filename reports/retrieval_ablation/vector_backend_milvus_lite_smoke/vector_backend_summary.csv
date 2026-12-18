@@ -1,0 +1,2 @@
+backend,rows,ok_rows,errors,chunk_hit_rate,source_hit_rate,avg_latency_ms
+milvus,2,2,0,0.0,1.0,1127.39

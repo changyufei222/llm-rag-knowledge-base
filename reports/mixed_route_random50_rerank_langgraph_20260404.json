@@ -1,0 +1,1068 @@
+{
+  "summary": {
+    "seed": 20260404,
+    "sampling": "with_replacement_from_eval_template_25",
+    "population_size": 25,
+    "samples": 50,
+    "completed": 50,
+    "errors": 0,
+    "quality_passed_count": 50,
+    "answer_keyword_hit_rate_avg": 1.0,
+    "source_hit_rate_avg": 1.0,
+    "avg_elapsed_s": 13.344,
+    "compression_used_count": 25,
+    "route_counts": {
+      "doc": 25,
+      "interaction-centered": 25
+    },
+    "record_type_counts": {
+      "docx": 25,
+      "csv": 25
+    },
+    "unique_row_count": 22,
+    "top_repeated_rows": [
+      [
+        15,
+        7
+      ],
+      [
+        12,
+        4
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        9,
+        3
+      ],
+      [
+        10,
+        3
+      ],
+      [
+        18,
+        3
+      ],
+      [
+        24,
+        2
+      ],
+      [
+        7,
+        2
+      ],
+      [
+        23,
+        2
+      ],
+      [
+        16,
+        2
+      ]
+    ]
+  },
+  "results": [
+    {
+      "sample_ordinal": 1,
+      "row_id": 15,
+      "question": "What is the retrieval layer used for in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 99.25,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The retrieval layer in the FBTP sample workflow is used to unify structured binder cards, methodology notes, and citation evidence for question answering and evaluation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 2,
+      "row_id": 5,
+      "question": "What is reported about the interaction between rev and DDX21? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 21.9,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl"
+      ],
+      "answer_preview": "The HIV-1 Rev protein interacts with the DEAD/H box RNA helicase DDX21 [1]. This interaction is crucial for the nuclear export of underspliced HIV mRNAs, a key step in the late phase of HIV replication [1]. Silencing DDX21 disrupts this process, leading to distinctive phenotypes that affect virus particle release and the levels and localization of unspliced and spliced HIV mRNAs, indicating DDX21 plays a complex regulatory role in the HIV lifecycle [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 3,
+      "row_id": 24,
+      "question": "Which citation field identifies the source itself in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.2,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The citation field that identifies the source itself is the **source title**[1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 4,
+      "row_id": 7,
+      "question": "What is reported about the interaction between tan and Asx? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.54,
+      "sources": [
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The interaction between Tantalus (TAN) and Additional sex combs (Asx) involves their association at numerous euchromatic sites on polytene chromosomes in salivary glands [1]. This interaction does not affect homeotic genes but is significant for sensory organ development, suggesting TAN confers tissue-specific functions to Asx, potentially acting as a tissue-specific cofactor [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 5,
+      "row_id": 13,
+      "question": "Why was the FBTP sample workflow created?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.95,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The FBTP sample workflow was created to unify structured binder cards, methodology notes, and citation evidence into a single retrieval layer for question answering and evaluation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 6,
+      "row_id": 5,
+      "question": "What is reported about the interaction between rev and DDX21? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.46,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl"
+      ],
+      "answer_preview": "The HIV-1 Rev protein interacts with DDX21, a DEAD/H box RNA helicase. This interaction is crucial for the nuclear export of underspliced HIV mRNAs, a key step in late-phase HIV replication. Silencing DDX21 disrupts virus particle release and alters the levels and localization of unspliced and spliced HIV mRNAs, indicating DDX21 plays a complex regulatory role in the HIV lifecycle [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 7,
+      "row_id": 15,
+      "question": "What is the retrieval layer used for in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.38,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The FBTP sample workflow uses the retrieval layer to unify structured binder cards, methodology notes, and citation evidence for question answering and evaluation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 8,
+      "row_id": 23,
+      "question": "What citation tracing fields does each FBTP sample answer return?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 5.67,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "Each FBTP sample answer returns citation tracing fields in a fixed schema: source title, source identifier, and publication date [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 9,
+      "row_id": 16,
+      "question": "Which PDB quality metrics does the FBTP sample workflow check before a structure is used as evidence?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.59,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The FBTP sample workflow checks three PDB quality metrics: resolution, R-free, and clashscore [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 10,
+      "row_id": 4,
+      "question": "What is reported about the interaction between Blos1 and Rab11? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.79,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl"
+      ],
+      "answer_preview": "The interaction between Blos1, a subunit of the BLOC-1 complex, and Rab11 is crucial for the biogenesis of lysosome-related organelles, specifically pigment granules, in *Drosophila melanogaster* [1]. This interaction is essential for normal eye pigmentation and glutamatergic transmission; its disruption leads to pigmentation defects and abnormal behavior [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 11,
+      "row_id": 20,
+      "question": "Which signal in the sample workflow captures thermal-motion-like flexibility changes?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 5.08,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "B-factor shifts capture thermal-motion-like flexibility changes in the FBTP sample workflow [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 12,
+      "row_id": 9,
+      "question": "What is reported about the interaction between wip-1 and wsp-1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.79,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "Based on the provided evidence:\n\nWIP-1 interacts with WSP-1 in *C. elegans*, and they maintain each other's protein levels [1]. This interaction is crucial for reorganizing the actin cytoskeleton, which is essential for cell motility and shape changes [1]. Biologically, disrupting this interaction causes embryonic lethality and defects in hypodermal cell migration, highlighting its critical role in the developmental process of ventral enclosure [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 13,
+      "row_id": 12,
+      "question": "What is reported about the interaction between SPC110 and CMD1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.12,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The interaction between SPC110 and calmodulin (CMD1) is essential for proper spindle pole body (SPB) function. Mutations in SPC110 that disrupt this binding cause defective SPBs, resulting in abnormal or broken spindles during metaphase and failure in DNA segregation, ultimately leading to cell lethality [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 14,
+      "row_id": 5,
+      "question": "What is reported about the interaction between rev and DDX21? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 23.12,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl"
+      ],
+      "answer_preview": "The HIV-1 Rev protein interacts with DDX21, a DEAD/H box RNA helicase [1]. This interaction is crucial for the nuclear export of unspliced HIV mRNAs, a key step in the late phase of HIV replication [1]. Silencing DDX21 disrupts this process, affecting virus particle release and the levels and localization of unspliced and spliced HIV mRNAs [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 15,
+      "row_id": 15,
+      "question": "What is the retrieval layer used for in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.63,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The FBTP sample workflow uses the retrieval layer to unify structured binder cards, methodology notes, and citation evidence for question answering and evaluation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 16,
+      "row_id": 14,
+      "question": "What does the FBTP sample workflow unify into one retrieval layer?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.59,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The FBTP sample workflow unifies structured binder cards, methodology notes, and citation evidence into one retrieval layer [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 17,
+      "row_id": 8,
+      "question": "What is reported about the interaction between ABCC8 and KCNJ11? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.39,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The N-terminal bundle of five transmembrane helices in SUR (ABCC8) specifically associates with KIR6.2 (KCNJ11) [1]. This interaction enhances the surface expression of KIR6.2 and forces its nearly silent pores to become active, resembling native KATP channels [1]. It also modulates the gating of the KIR pore, with cytoplasmic residues helping to establish the channel's kinetic properties [1]. This assembly is essential for forming functional KATP channels.",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 18,
+      "row_id": 9,
+      "question": "What is reported about the interaction between wip-1 and wsp-1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.37,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "Based on the provided evidence, the interaction between WIP-1 and WSP-1 in *C. elegans* is reported to be mutually stabilizing, as they maintain each other's protein levels [1]. This interaction is crucial for reorganizing the actin cytoskeleton, which is essential for processes like cell motility and shape changes [1]. Biologically, disrupting this interaction results in embryonic lethality and specific defects in hypodermal cell migration, highlighting its critical role during ventral enclosur",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 19,
+      "row_id": 25,
+      "question": "Which citation field records the publication timing in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.15,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The citation field that records the publication timing is the **publication date**[1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 20,
+      "row_id": 10,
+      "question": "What is reported about the interaction between MSS116 and RPO41? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 21.24,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The DEAD box protein Mss116p binds to the mitochondrial RNA polymerase RPO41, stabilizing it in a post-translocated state and enhancing its processivity [1]. This interaction lowers the concentration of nucleotide substrate required for the polymerase to escape pausing, increasing mitochondrial transcription efficiency [1]. Overexpression of either RPO41 or MSS116 can improve cell survival under stress conditions [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 21,
+      "row_id": 15,
+      "question": "What is the retrieval layer used for in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.74,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The retrieval layer in the FBTP sample workflow is used to unify structured binder cards, methodology notes, and citation evidence for question answering and evaluation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 22,
+      "row_id": 15,
+      "question": "What is the retrieval layer used for in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.9,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The retrieval layer in the FBTP sample workflow is used for question answering and evaluation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 23,
+      "row_id": 20,
+      "question": "Which signal in the sample workflow captures thermal-motion-like flexibility changes?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 4.21,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The signal in the sample workflow that captures thermal-motion-like flexibility changes is **B-factor shifts** [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 24,
+      "row_id": 11,
+      "question": "What is reported about the interaction between ytr and Tsp68C? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 19.63,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "Based solely on the provided evidence:\n\nOverexpression of the tetraspanin gene **Tsp68C** suppresses abnormal proliferation and differentiation of hemocytes in *Drosophila* larvae with **ytr** mutations [1]. This indicates that Tsp68C plays a crucial role in regulating cell proliferation and differentiation within the hematopoietic tissue, and its overexpression can compensate for the loss of ytr function in this context [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 25,
+      "row_id": 10,
+      "question": "What is reported about the interaction between MSS116 and RPO41? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.09,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The DEAD box protein Mss116p binds to the mitochondrial RNA polymerase RPO41, stabilizing it in a post-translocated state and enhancing its processivity [1]. This interaction lowers the required concentration of nucleotide substrate for the polymerase to escape pausing, thereby increasing mitochondrial transcription efficiency [1]. Overexpression of either RPO41 or MSS116 can increase cell survival under stress conditions [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 26,
+      "row_id": 9,
+      "question": "What is reported about the interaction between wip-1 and wsp-1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.55,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "Based solely on the provided evidence:\n\nThe interaction between WIP-1 and WSP-1 in *C. elegans* is reported to be reciprocal, with each protein maintaining the levels of the other [1]. This interaction is crucial for reorganizing the actin cytoskeleton, which is essential for cell motility and shape changes [1]. Biologically, disrupting this interaction results in embryonic lethality and specific defects in hypodermal cell migration, underscoring its critical role in the developmental process of",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 27,
+      "row_id": 15,
+      "question": "What is the retrieval layer used for in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.87,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The retrieval layer in the FBTP sample workflow is used to unify structured binder cards, methodology notes, and citation evidence for question answering and evaluation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 28,
+      "row_id": 3,
+      "question": "What is reported about the interaction between CET1 and CEG1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 22.19,
+      "sources": [
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The CET1 gene encodes the beta subunit (RNA 5'-triphosphatase) of the yeast mRNA capping enzyme, and it interacts with the alpha subunit (mRNA guanylyltransferase) encoded by the CEG1 gene to form the functional enzyme [1]. This interaction is crucial for yeast cell growth, as it enables proper mRNA processing and maturation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 29,
+      "row_id": 24,
+      "question": "Which citation field identifies the source itself in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.62,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The citation field that identifies the source itself is the **source title**[1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 30,
+      "row_id": 12,
+      "question": "What is reported about the interaction between SPC110 and CMD1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 20.66,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The interaction between SPC110 and calmodulin (CMD1) is essential for proper spindle pole body (SPB) function. Mutations in SPC110 that disrupt this binding lead to defective SPBs, resulting in abnormal or broken spindles during metaphase and a failure in DNA segregation, which causes loss of cell viability and lethal failure [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 31,
+      "row_id": 23,
+      "question": "What citation tracing fields does each FBTP sample answer return?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.56,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "Each FBTP sample answer returns the citation tracing fields: source title, source identifier, and publication date [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 32,
+      "row_id": 16,
+      "question": "Which PDB quality metrics does the FBTP sample workflow check before a structure is used as evidence?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.42,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The FBTP sample workflow checks three PDB quality metrics: resolution, R-free, and clashscore [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 33,
+      "row_id": 11,
+      "question": "What is reported about the interaction between ytr and Tsp68C? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.7,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The evidence reports that overexpression of the tetraspanin gene **Tsp68C** suppresses abnormal proliferation and differentiation of hemocytes in *Drosophila* larvae with **ytr** mutations [1]. This indicates Tsp68C plays a crucial role in regulating cell proliferation and differentiation within hematopoietic tissue, specifically in the context of the ytr and Ras/Raf/MAPK pathways [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 34,
+      "row_id": 12,
+      "question": "What is reported about the interaction between SPC110 and CMD1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.42,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "Based on the provided evidence, mutations in the SPC110 gene disrupt its binding with calmodulin (CMD1) [1]. This disruption leads to defective spindle pole body (SPB) function, resulting in abnormal or broken spindles during metaphase where one SPB detaches from the nuclear DNA [1]. The biological significance is that this failure in proper spindle function causes improper DNA segregation, resulting in a loss of cell viability and lethal failure [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 35,
+      "row_id": 7,
+      "question": "What is reported about the interaction between tan and Asx? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.64,
+      "sources": [
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The interaction between Tantalus (TAN) and Additional sex combs (Asx) occurs at many euchromatic sites on polytene chromosomes in salivary glands [1]. This interaction does not regulate homeotic genes but is involved in sensory organ development, suggesting TAN confers tissue-specific functions to Asx, potentially as a cofactor regulated by subcellular localization [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 36,
+      "row_id": 22,
+      "question": "Which signal in the sample workflow focuses on movement around the binding interface?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 6.93,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The signal in the sample workflow that focuses on movement around the binding interface is **local loop displacement around the binding interface** [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 37,
+      "row_id": 6,
+      "question": "What is reported about the interaction between ASF1 and BDF1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 20.0,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "ASF1 (a histone chaperone) interacts with BDF1 (a bromodomain factor associated with TFIID) [1]. This interaction links TFIID to chromatin factors, enhancing its ability to initiate transcription from chromatin templates [1]. The absence of either protein disrupts transcription, indicating the interaction is crucial for normal gene expression [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 38,
+      "row_id": 22,
+      "question": "Which signal in the sample workflow focuses on movement around the binding interface?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 5.16,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The signal in the sample workflow that focuses on movement around the binding interface is **local loop displacement around the binding interface** [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 39,
+      "row_id": 25,
+      "question": "Which citation field records the publication timing in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.71,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The citation field that records the publication timing is **publication date** [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 40,
+      "row_id": 14,
+      "question": "What does the FBTP sample workflow unify into one retrieval layer?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.45,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The FBTP sample workflow unifies structured binder cards, methodology notes, and citation evidence into one retrieval layer [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 41,
+      "row_id": 18,
+      "question": "Which PDB quality metric in the sample workflow reflects steric problems?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 4.9,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The PDB quality metric in the sample workflow that reflects steric problems is the **clashscore** [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 42,
+      "row_id": 18,
+      "question": "Which PDB quality metric in the sample workflow reflects steric problems?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.31,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The PDB quality metric in the sample workflow that reflects steric problems is the **clashscore**[1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 43,
+      "row_id": 1,
+      "question": "What is reported about the interaction between KLK7 and CDSN? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.79,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The interaction between KLK7 (SCCE) and CDSN results in the direct cleavage of CDSN, contributing to the degradation of corneodesmosomal adhesive proteins necessary for skin desquamation [1]. Additionally, KLK5 (SCTE) can activate KLK7, enhancing its proteolytic activity [1]. This indicates a tightly regulated balance between proteases and their inhibitors in the process of skin desquamation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 44,
+      "row_id": 15,
+      "question": "What is the retrieval layer used for in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.19,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The retrieval layer in the FBTP sample workflow is used to unify structured binder cards, methodology notes, and citation evidence for question answering and evaluation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 45,
+      "row_id": 2,
+      "question": "What is reported about the interaction between MED15 and sbp-1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.78,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The interaction between the sterol regulatory element binding protein (SREBP/sbp-1) and the ARC105/MED15 subunit activates target genes involved in lipid homeostasis [1]. Specifically, it regulates genes responsible for the desaturation of stearic acid to oleic acid, which is critical for maintaining fatty acid homeostasis [1]. Disruption of this interaction in *C. elegans* leads to impaired intestinal fat storage [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 46,
+      "row_id": 12,
+      "question": "What is reported about the interaction between SPC110 and CMD1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 20.81,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "Based solely on the provided evidence:\n\nThe interaction between SPC110 and calmodulin (CMD1) is critical for proper spindle pole body (SPB) function. Mutations in *SPC110* that disrupt this binding lead to defective SPBs, resulting in abnormal or broken spindles during metaphase and improper DNA segregation, which causes loss of cell viability and lethal failure [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 47,
+      "row_id": 10,
+      "question": "What is reported about the interaction between MSS116 and RPO41? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 21.09,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The DEAD box protein Mss116p binds to the mitochondrial RNA polymerase RPO41, stabilizing it in a post-translocated state and enhancing its processivity [1]. This interaction lowers the concentration of nucleotide substrate needed for the polymerase to escape pausing, thereby increasing the efficiency of mitochondrial transcription [1]. Overexpression of either RPO41 or MSS116 can increase cell survival under stress conditions [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 48,
+      "row_id": 4,
+      "question": "What is reported about the interaction between Blos1 and Rab11? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.51,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl"
+      ],
+      "answer_preview": "The interaction between Blos1 (a subunit of the BLOC-1 complex) and Rab11 is crucial for the biogenesis of lysosome-related organelles, specifically pigment granules, in *Drosophila melanogaster* [1]. This interaction is essential for normal eye pigmentation and glutamatergic transmission; its disruption causes pigmentation defects and abnormal behavior [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 49,
+      "row_id": 6,
+      "question": "What is reported about the interaction between ASF1 and BDF1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 18.15,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "ASF1, a histone chaperone, interacts with BDF1, a bromodomain factor associated with the transcription initiation factor TFIID [1]. This interaction links TFIID to chromatin factors, enhancing its ability to initiate transcription from chromatin templates [1]. The absence of either ASF1 or BDF1 disrupts transcription, indicating their interaction is crucial for normal gene expression [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 50,
+      "row_id": 18,
+      "question": "Which PDB quality metric in the sample workflow reflects steric problems?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.01,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The PDB quality metric in the sample workflow that reflects steric problems is **clashscore** [1].",
+      "error": ""
+    }
+  ]
+}

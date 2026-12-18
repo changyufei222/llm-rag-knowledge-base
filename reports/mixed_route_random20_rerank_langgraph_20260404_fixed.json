@@ -1,0 +1,423 @@
+{
+  "summary": {
+    "seed": 20260403,
+    "samples": 20,
+    "completed": 20,
+    "errors": 0,
+    "quality_passed_count": 20,
+    "answer_keyword_hit_rate_avg": 1.0,
+    "source_hit_rate_avg": 1.0,
+    "avg_elapsed_s": 15.0055,
+    "compression_used_count": 10,
+    "route_counts": {
+      "interaction-centered": 10,
+      "doc": 10
+    },
+    "record_type_counts": {
+      "csv": 10,
+      "docx": 10
+    }
+  },
+  "results": [
+    {
+      "sample_ordinal": 1,
+      "row_id": 4,
+      "question": "What is reported about the interaction between Blos1 and Rab11? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 106.64,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl"
+      ],
+      "answer_preview": "The interaction between Blos1, a subunit of the BLOC-1 complex, and Rab11 is crucial for the biogenesis of lysosome-related organelles, specifically pigment granules, in *Drosophila melanogaster* [1]. This interaction is essential for normal eye pigmentation and glutamatergic transmission; its disruption results in pigmentation defects and abnormal behavior [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 2,
+      "row_id": 21,
+      "question": "Which signal in the sample workflow captures alternative backbone conformations?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 4.57,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The signal in the sample workflow that captures alternative backbone conformations is conformer differences [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 3,
+      "row_id": 14,
+      "question": "What does the FBTP sample workflow unify into one retrieval layer?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 4.89,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The FBTP sample workflow unifies structured binder cards, methodology notes, and citation evidence into one retrieval layer [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 4,
+      "row_id": 20,
+      "question": "Which signal in the sample workflow captures thermal-motion-like flexibility changes?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.47,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "B-factor shifts capture thermal-motion-like flexibility changes in the FBTP sample workflow [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 5,
+      "row_id": 2,
+      "question": "What is reported about the interaction between MED15 and sbp-1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 19.84,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "For MED15 and sbp-1, The sterol regulatory element binding protein (SREBP) interacts with the ARC105/MED15 subunit, activating target genes involved in lipid homeostasis [1]. This interaction regulates the expression of genes for the desaturation of stearic acid to oleic acid, a critical process in fatty acid homeostasis [1]. Disruption of this interaction in *C. elegans* leads to impaired intestinal fat storage, infertility, decreased size, and slow locomotion, phenotypes that can be significan",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 6,
+      "row_id": 23,
+      "question": "What citation tracing fields does each FBTP sample answer return?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.79,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "Each FBTP sample answer returns the citation tracing fields: source title, source identifier, and publication date [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 7,
+      "row_id": 1,
+      "question": "What is reported about the interaction between KLK7 and CDSN? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.04,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "Based solely on the provided evidence:\n\nThe interaction between KLK7 and CDSN results in the direct cleavage of CDSN [1]. This cleavage contributes to the degradation of corneodesmosomal proteins, which is a necessary process for skin desquamation (shedding) [1]. The proteolytic activity of KLK7 can be enhanced by activation from KLK5, indicating a regulated protease network [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 8,
+      "row_id": 24,
+      "question": "Which citation field identifies the source itself in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 4.14,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The citation field that identifies the source itself is the **source title**[1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 9,
+      "row_id": 15,
+      "question": "What is the retrieval layer used for in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.82,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The retrieval layer in the FBTP sample workflow is used to unify structured binder cards, methodology notes, and citation evidence for question answering and evaluation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 10,
+      "row_id": 3,
+      "question": "What is reported about the interaction between CET1 and CEG1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.32,
+      "sources": [
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The CET1 gene encodes the beta subunit (RNA 5'-triphosphatase) of the yeast mRNA capping enzyme, and it interacts with the alpha subunit (mRNA guanylyltransferase) encoded by the CEG1 gene to form the functional enzyme [1]. This interaction is crucial for yeast cell growth, as it enables proper mRNA processing and maturation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 11,
+      "row_id": 19,
+      "question": "How does the FBTP sample workflow describe backbone flexibility?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 5.13,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The FBTP sample workflow describes backbone flexibility with three signals: B-factor shifts, conformer differences, and local loop displacement around the binding interface [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 12,
+      "row_id": 12,
+      "question": "What is reported about the interaction between SPC110 and CMD1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.55,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The interaction between SPC110 and calmodulin (CMD1) is essential for proper spindle pole body (SPB) function. Mutations in SPC110 that disrupt this binding lead to defective SPBs, resulting in abnormal or broken spindles where one SPB detaches from the nuclear DNA. This failure prevents proper DNA segregation, causing loss of cell viability and lethal failure [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 13,
+      "row_id": 11,
+      "question": "What is reported about the interaction between ytr and Tsp68C? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.94,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "Overexpression of the tetraspanin gene Tsp68C suppresses abnormal hemocyte proliferation and differentiation in *Drosophila* larvae with *ytr* mutations or overactive Ras/Raf/MAPK pathways [1]. This indicates Tsp68C's specific, crucial role in regulating cell proliferation and differentiation within hematopoietic tissue, but it does not affect overproliferation driven by a constitutively active Jak, showing pathway specificity [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 14,
+      "row_id": 13,
+      "question": "Why was the FBTP sample workflow created?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.8,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The FBTP sample workflow was created to unify structured binder cards, methodology notes, and citation evidence into a single retrieval layer for question answering and evaluation [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 15,
+      "row_id": 25,
+      "question": "Which citation field records the publication timing in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.45,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The citation field that records the publication timing is the publication date [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 16,
+      "row_id": 7,
+      "question": "What is reported about the interaction between tan and Asx? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.37,
+      "sources": [
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "Based solely on the provided evidence [1], the interaction between Tantalus (TAN) and Additional sex combs (Asx) in *Drosophila* involves their association at numerous euchromatic sites on polytene chromosomes in salivary glands [1]. The biological significance is that this interaction does not regulate homeotic genes but instead influences sensory organ development, suggesting TAN confers tissue-specific functions to Asx, potentially acting as a tissue-specific cofactor [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 17,
+      "row_id": 10,
+      "question": "What is reported about the interaction between MSS116 and RPO41? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.1,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The DEAD box protein Mss116p binds to the mitochondrial RNA polymerase RPO41, stabilizing it in a post-translocated state and enhancing its processivity [1]. This interaction lowers the concentration of nucleotide substrate needed for the polymerase to escape pausing, thereby increasing the efficiency of mitochondrial transcription [1]. Overexpression of either RPO41 or MSS116 can increase cell survival under stress conditions [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 18,
+      "row_id": 8,
+      "question": "What is reported about the interaction between ABCC8 and KCNJ11? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 16.75,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "The N-terminal bundle of five transmembrane helices in SUR (ABCC8) specifically associates with KIR6.2 (KCNJ11) [1]. This interaction enhances the surface expression of KCNJ11 and forces its nearly silent pores to become active, mimicking native KATP channels [1]. Furthermore, it modulates the gating of the KIR pore, with cytoplasmic residues helping to balance activation to establish proper pore kinetics [1]. This interaction is therefore crucial for forming functional KATP channels.",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 19,
+      "row_id": 22,
+      "question": "Which signal in the sample workflow focuses on movement around the binding interface?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 2.8,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "The signal in the sample workflow that focuses on movement around the binding interface is **local loop displacement around the binding interface** [1].",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 20,
+      "row_id": 9,
+      "question": "What is reported about the interaction between wip-1 and wsp-1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.7,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "WIP-1 interacts with WSP-1 in *C. elegans*, and they maintain each other's protein levels [1]. This interaction is crucial for reorganizing the actin cytoskeleton, which is essential for cell motility and shape changes [1]. Disrupting the interaction causes embryonic lethality and defects in hypodermal cell migration, highlighting its critical role in ventral enclosure [1].",
+      "error": ""
+    }
+  ]
+}

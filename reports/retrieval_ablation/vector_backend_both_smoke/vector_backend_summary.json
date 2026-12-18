@@ -1,0 +1,18 @@
+{
+  "pgvector": {
+    "rows": 2,
+    "ok_rows": 1,
+    "errors": 1,
+    "chunk_hit_rate": 0.0,
+    "source_hit_rate": 1.0,
+    "avg_latency_ms": 27965.91
+  },
+  "milvus": {
+    "rows": 2,
+    "ok_rows": 0,
+    "errors": 2,
+    "chunk_hit_rate": null,
+    "source_hit_rate": null,
+    "avg_latency_ms": 2.24
+  }
+}

@@ -1,0 +1,4 @@
+variant,retrieval_profile,samples,answer_rate,avg_source_hit_rate,avg_answer_keyword_hit_rate,avg_chunk_hit_rate,avg_gt_char_f1,avg_context_count,avg_top_score,avg_latency_ms
+bm25,baseline_v1,20,1.0,1.0,0.3,0.25,0.0814,5.0,105.799,28.5665
+dense,baseline_v1,20,1.0,0.35,0.3667,0.15,0.168,5.0,0.6859,24509.1035
+hybrid,baseline_v1,20,1.0,0.35,0.4167,0.15,0.1684,5.0,0.5153,1634.7045

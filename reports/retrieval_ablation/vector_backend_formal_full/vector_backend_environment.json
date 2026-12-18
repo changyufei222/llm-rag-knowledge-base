@@ -1,0 +1,28 @@
+{
+  "eval_pack": "data/eval_packs/semantic_abstract_eval_pack.jsonl",
+  "top_k": 5,
+  "max_rows": 150,
+  "pgvector": {
+    "table": "fbbp_vector_backend_ablation_full_local_hash",
+    "embedding_provider": "local_hash",
+    "table_setup": {
+      "ok": true,
+      "created": true,
+      "table": "fbbp_vector_backend_ablation_full_local_hash",
+      "record_count": 3992,
+      "upserted": 3992,
+      "embedding_provider": "local_hash"
+    }
+  },
+  "milvus": {
+    "available": true,
+    "uri_configured": true,
+    "mode": "milvus_lite",
+    "collection": {
+      "ok": true,
+      "created": true,
+      "record_count": 3992,
+      "mode": "milvus_lite"
+    }
+  }
+}

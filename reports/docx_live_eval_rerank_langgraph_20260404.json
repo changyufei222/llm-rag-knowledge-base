@@ -1,0 +1,114 @@
+{
+  "summary": {
+    "samples": 13,
+    "answer_keyword_hit_rate_avg": 1.0,
+    "source_hit_rate_avg": 1.0,
+    "max_elapsed_s": 108.61
+  },
+  "results": [
+    {
+      "idx": 1,
+      "question": "Why was the FBTP sample workflow created?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 108.61,
+      "answer": "The FBTP sample workflow was created to unify structured binder cards, methodology notes, and citation evidence into a single retrieval layer for question answering and evaluation [1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.806 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 2,
+      "question": "What does the FBTP sample workflow unify into one retrieval layer?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 2.73,
+      "answer": "The FBTP sample workflow unifies structured binder cards, methodology notes, and citation evidence into one retrieval layer [1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.806 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 3,
+      "question": "What is the retrieval layer used for in the FBTP sample workflow?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 5.52,
+      "answer": "The retrieval layer in the FBTP sample workflow is used to unify structured binder cards, methodology notes, and citation evidence for question answering and evaluation [1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.802 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 4,
+      "question": "Which PDB quality metrics does the FBTP sample workflow check before a structure is used as evidence?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 4.83,
+      "answer": "The FBTP sample workflow checks three PDB quality metrics: resolution, R-free, and clashscore [1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.825 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 5,
+      "question": "Which PDB quality metric in the sample workflow captures model fit to held-out reflections?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 2.17,
+      "answer": "R-free [1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.742 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 6,
+      "question": "Which PDB quality metric in the sample workflow reflects steric problems?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 3.4,
+      "answer": "clashscore [1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.693 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 7,
+      "question": "How does the FBTP sample workflow describe backbone flexibility?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 5.55,
+      "answer": "The FBTP sample workflow describes backbone flexibility using three signals: B-factor shifts, conformer differences, and local loop displacement around the binding interface [1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.794 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 8,
+      "question": "Which signal in the sample workflow captures thermal-motion-like flexibility changes?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 2.29,
+      "answer": "B-factor shifts capture thermal-motion-like flexibility changes in the FBTP sample workflow [1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.360 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 9,
+      "question": "Which signal in the sample workflow captures alternative backbone conformations?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 2.28,
+      "answer": "conformer differences [1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.373 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 10,
+      "question": "Which signal in the sample workflow focuses on movement around the binding interface?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 2.5,
+      "answer": "The signal that focuses on movement around the binding interface is **local loop displacement around the binding interface**[1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.379 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 11,
+      "question": "What citation tracing fields does each FBTP sample answer return?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 2.52,
+      "answer": "Each FBTP sample answer returns citation tracing fields in a fixed schema: source title, source identifier, and publication date [1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.776 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 12,
+      "question": "Which citation field identifies the source itself in the FBTP sample workflow?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 2.78,
+      "answer": "The citation field that identifies the source itself is the **source title** [1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.785 |  |  |  |  |  |  |"
+    },
+    {
+      "idx": 13,
+      "question": "Which citation field records the publication timing in the FBTP sample workflow?",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 2.56,
+      "answer": "The citation field that records the publication timing is the **publication date**[1].\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.780 |  |  |  |  |  |  |"
+    }
+  ]
+}

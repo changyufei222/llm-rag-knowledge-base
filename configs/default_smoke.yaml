@@ -1,0 +1,23 @@
+# Smoke configuration for quick end-to-end validation
+retrieval:
+  top_k: 6
+  rerank: false
+
+chunking:
+  chunk_size: 800
+  chunk_overlap: 120
+
+routing:
+  structured_threshold: 0.6
+
+database:
+  pg_table: rag_documents_smoke_bge_m3
+
+eval:
+  dataset_path: ../data/eval_template_smoke.jsonl
+  output_dir: ../reports/latest_smoke
+  top_k: 5
+  answer_mode: openai
+  include_evidence: false
+  fail_on_error: false
+  max_rows:

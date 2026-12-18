@@ -1,0 +1,19 @@
+retrieval:
+  top_k: 3
+  rerank: false
+
+chunking:
+  chunk_size: 800
+  chunk_overlap: 120
+
+routing:
+  structured_threshold: 0.6
+
+eval:
+  dataset_path: ../data/hf_ragppi_sample/ragppi_eval.jsonl
+  output_dir: ../reports/ragppi_sample
+  top_k: 3
+  answer_mode: openai
+  include_evidence: false
+  fail_on_error: false
+  max_rows:

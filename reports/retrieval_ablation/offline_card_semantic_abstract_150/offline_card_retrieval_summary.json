@@ -1,0 +1,92 @@
+[
+  {
+    "route_mode": "default",
+    "variant": "bm25",
+    "samples": 150,
+    "route_accuracy": 0.6,
+    "avg_source_hit_rate": 0.6,
+    "avg_chunk_hit_rate": 0.34,
+    "avg_context_count": 5.0,
+    "avg_latency_ms": 0.4081
+  },
+  {
+    "route_mode": "default",
+    "variant": "dense",
+    "samples": 150,
+    "route_accuracy": 0.6,
+    "avg_source_hit_rate": 0.6,
+    "avg_chunk_hit_rate": 0.24,
+    "avg_context_count": 5.0,
+    "avg_latency_ms": 0.2832
+  },
+  {
+    "route_mode": "default",
+    "variant": "hybrid",
+    "samples": 150,
+    "route_accuracy": 0.6,
+    "avg_source_hit_rate": 0.6,
+    "avg_chunk_hit_rate": 0.4333,
+    "avg_context_count": 5.0,
+    "avg_latency_ms": 0.8847
+  },
+  {
+    "route_mode": "repaired",
+    "variant": "bm25",
+    "samples": 150,
+    "route_accuracy": 0.9867,
+    "avg_source_hit_rate": 0.9867,
+    "avg_chunk_hit_rate": 0.52,
+    "avg_context_count": 5.0,
+    "avg_latency_ms": 0.4233
+  },
+  {
+    "route_mode": "repaired",
+    "variant": "dense",
+    "samples": 150,
+    "route_accuracy": 0.9867,
+    "avg_source_hit_rate": 0.9867,
+    "avg_chunk_hit_rate": 0.3867,
+    "avg_context_count": 5.0,
+    "avg_latency_ms": 0.302
+  },
+  {
+    "route_mode": "repaired",
+    "variant": "hybrid",
+    "samples": 150,
+    "route_accuracy": 0.9867,
+    "avg_source_hit_rate": 0.9867,
+    "avg_chunk_hit_rate": 0.7267,
+    "avg_context_count": 5.0,
+    "avg_latency_ms": 0.9417
+  },
+  {
+    "route_mode": "oracle",
+    "variant": "bm25",
+    "samples": 150,
+    "route_accuracy": 1.0,
+    "avg_source_hit_rate": 1.0,
+    "avg_chunk_hit_rate": 0.5333,
+    "avg_context_count": 5.0,
+    "avg_latency_ms": 0.4261
+  },
+  {
+    "route_mode": "oracle",
+    "variant": "dense",
+    "samples": 150,
+    "route_accuracy": 1.0,
+    "avg_source_hit_rate": 1.0,
+    "avg_chunk_hit_rate": 0.3933,
+    "avg_context_count": 5.0,
+    "avg_latency_ms": 0.3139
+  },
+  {
+    "route_mode": "oracle",
+    "variant": "hybrid",
+    "samples": 150,
+    "route_accuracy": 1.0,
+    "avg_source_hit_rate": 1.0,
+    "avg_chunk_hit_rate": 0.7333,
+    "avg_context_count": 5.0,
+    "avg_latency_ms": 0.9851
+  }
+]

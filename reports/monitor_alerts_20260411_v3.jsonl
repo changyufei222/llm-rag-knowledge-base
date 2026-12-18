@@ -1,0 +1,1 @@
+{"alert_type": "latency", "severity": "medium", "total_latency_ms": 144274.55, "threshold_ms": 8000.0, "route": "interaction-centered", "engine": "direct", "timestamp": 1775886871}

@@ -1,0 +1,3 @@
+variant,samples,answer_rate,avg_source_hit_rate,avg_answer_keyword_hit_rate,avg_gt_char_f1,avg_context_count,avg_top_score,avg_latency_ms
+bm25,2,1.0,0.0,0.0,0.121,5.0,26.4198,21.455
+dense,2,1.0,1.0,1.0,0.2819,1.0,0.7015,3058.0

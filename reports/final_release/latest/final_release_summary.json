@@ -1,0 +1,338 @@
+{
+  "schema_version": "fbbp.rag.final_release.v1",
+  "created_at_utc": "2026-05-04T16:49:56.194881+00:00",
+  "ok": true,
+  "passed_count": 11,
+  "check_count": 11,
+  "checks": [
+    {
+      "name": "data_summary",
+      "ok": true,
+      "details": {
+        "path": "<local_repo_path>\\data\\schema_tables_rag_ready\\summary.json",
+        "summary": {
+          "schema_dir": "<local_path_removed>/schema_tables",
+          "output_dir": "<local_repo_path>/data/schema_tables_rag_ready",
+          "table_count": 31,
+          "raw_record_count": 86564,
+          "protein_card_count": 1996,
+          "interaction_card_count": 1996,
+          "protein_card_v2_count": 1996,
+          "interaction_card_v2_count": 1996,
+          "relationship_count": 15
+        },
+        "missing_or_zero": []
+      }
+    },
+    {
+      "name": "rag_ready_files",
+      "ok": true,
+      "details": {
+        "raw_records.jsonl": {
+          "path": "<local_repo_path>\\data\\schema_tables_rag_ready\\raw_records.jsonl",
+          "exists": true,
+          "bytes": 94043110
+        },
+        "protein_cards.jsonl": {
+          "path": "<local_repo_path>\\data\\schema_tables_rag_ready\\protein_cards.jsonl",
+          "exists": true,
+          "bytes": 2721897
+        },
+        "interaction_cards.jsonl": {
+          "path": "<local_repo_path>\\data\\schema_tables_rag_ready\\interaction_cards.jsonl",
+          "exists": true,
+          "bytes": 1825238
+        },
+        "protein_cards_v2.jsonl": {
+          "path": "<local_repo_path>\\data\\schema_tables_rag_ready\\protein_cards_v2.jsonl",
+          "exists": true,
+          "bytes": 3579676
+        },
+        "interaction_cards_v2.jsonl": {
+          "path": "<local_repo_path>\\data\\schema_tables_rag_ready\\interaction_cards_v2.jsonl",
+          "exists": true,
+          "bytes": 2338238
+        },
+        "fk_report.json": {
+          "path": "<local_repo_path>\\data\\schema_tables_rag_ready\\fk_report.json",
+          "exists": true,
+          "bytes": 5919
+        }
+      }
+    },
+    {
+      "name": "offline_eval_outputs",
+      "ok": true,
+      "details": {
+        "missing": {},
+        "summary": {
+          "samples": 25,
+          "answer_rate": 1.0,
+          "error_rate": 0.0,
+          "dataset_path": "data/eval_template.jsonl",
+          "output_dir": "reports/latest",
+          "routes": {
+            "csv": 12,
+            "docx": 13
+          },
+          "avg_context_count": 2.92,
+          "avg_top_score": 0.5145,
+          "avg_latency_ms": 43.2184,
+          "avg_gt_char_f1": 0.1878,
+          "avg_answer_keyword_hit_rate": 0.9733,
+          "avg_source_hit_rate": 1.0
+        },
+        "thresholds": {
+          "samples": ">=20",
+          "answer_rate": ">=0.9",
+          "error_rate": "<=0.1",
+          "avg_source_hit_rate": ">=0.8"
+        }
+      }
+    },
+    {
+      "name": "offline_eval_slices",
+      "ok": true,
+      "details": {
+        "path": "<local_repo_path>\\reports\\latest\\offline_eval_slice_summary.json",
+        "record_type_slices": [
+          "csv",
+          "docx"
+        ],
+        "tag_slices": [
+          "citations",
+          "csv",
+          "docx",
+          "flexibility",
+          "interaction",
+          "methodology",
+          "motivation",
+          "quality",
+          "ragppi",
+          "scope",
+          "structure",
+          "usage"
+        ],
+        "missing_required_tags": []
+      }
+    },
+    {
+      "name": "formal_eval_outputs",
+      "ok": true,
+      "details": {
+        "missing": {},
+        "missing_pack": {},
+        "summary": {
+          "samples": 120,
+          "answer_rate": 1.0,
+          "error_rate": 0.0,
+          "dataset_path": "data/eval_packs/formal_eval_pack.jsonl",
+          "output_dir": "reports/formal_eval/latest",
+          "routes": {
+            "csv": 120
+          },
+          "avg_context_count": 1.0,
+          "avg_top_score": 0.6895,
+          "avg_latency_ms": 1444.1298,
+          "avg_gt_char_f1": 0.2459,
+          "avg_answer_keyword_hit_rate": 1.0,
+          "avg_source_hit_rate": 1.0
+        },
+        "manifest": {
+          "schema_version": "fbbp.rag.formal_eval_pack.v3",
+          "smoke_samples": 25,
+          "formal_samples": 120,
+          "extended_samples": 300,
+          "combined_samples": 325,
+          "formal_record_types": [
+            "csv"
+          ],
+          "formal_tags": [
+            "csv",
+            "fbbp_formal",
+            "formal_eval",
+            "interaction_card_v2",
+            "interaction_identity",
+            "interaction_scaffold",
+            "protein_card_v2",
+            "protein_identity",
+            "protein_organism"
+          ],
+          "extended_record_types": [
+            "csv"
+          ],
+          "extended_tags": [
+            "csv",
+            "fbbp_formal",
+            "formal_eval",
+            "interaction_card_v2",
+            "interaction_identity",
+            "interaction_scaffold",
+            "protein_card_v2",
+            "protein_identity",
+            "protein_organism"
+          ],
+          "sources": {
+            "smoke": "data\\eval_template.jsonl",
+            "interaction_cards_v2": "data\\schema_tables_rag_ready\\interaction_cards_v2.jsonl",
+            "protein_cards_v2": "data\\schema_tables_rag_ready\\protein_cards_v2.jsonl"
+          }
+        },
+        "thresholds": {
+          "samples": ">=50",
+          "answer_rate": ">=0.85",
+          "error_rate": "<=0.15",
+          "avg_source_hit_rate": ">=0.75"
+        }
+      }
+    },
+    {
+      "name": "extended_eval_outputs",
+      "ok": true,
+      "details": {
+        "missing": {},
+        "summary": {
+          "samples": 300,
+          "answer_rate": 0.9867,
+          "error_rate": 0.0067,
+          "dataset_path": "data/eval_packs/extended_eval_pack.jsonl",
+          "output_dir": "reports/extended_eval/latest",
+          "routes": {
+            "csv": 300
+          },
+          "avg_context_count": 0.9867,
+          "avg_top_score": 0.6875,
+          "avg_latency_ms": 956.7837,
+          "avg_gt_char_f1": 0.2502,
+          "avg_answer_keyword_hit_rate": 0.9933,
+          "avg_source_hit_rate": 0.9933
+        },
+        "thresholds": {
+          "samples": ">=300"
+        }
+      }
+    },
+    {
+      "name": "docker_compose",
+      "ok": true,
+      "details": {
+        "path": "<local_repo_path>\\docker-compose.yml",
+        "services": [
+          "postgres"
+        ],
+        "postgres_ok": true,
+        "docker_live": {
+          "required": false,
+          "checked": true,
+          "ok": true,
+          "returncode": 0,
+          "stderr_tail": []
+        }
+      }
+    },
+    {
+      "name": "api_security_controls_documented",
+      "ok": true,
+      "details": {
+        "missing": []
+      }
+    },
+    {
+      "name": "quickstart_demo_assets",
+      "ok": true,
+      "details": {
+        "missing_files": {},
+        "missing_readme_markers": []
+      }
+    },
+    {
+      "name": "data_governance_doc",
+      "ok": true,
+      "details": {
+        "path": "<local_repo_path>\\docs\\DATA_GOVERNANCE.md",
+        "missing": []
+      }
+    },
+    {
+      "name": "fbbp_public_naming",
+      "ok": true,
+      "details": {
+        "uppercase_fbtp_hits": []
+      }
+    }
+  ],
+  "data_summary": {
+    "schema_dir": "<local_path_removed>/schema_tables",
+    "output_dir": "<local_repo_path>/data/schema_tables_rag_ready",
+    "table_count": 31,
+    "raw_record_count": 86564,
+    "protein_card_count": 1996,
+    "interaction_card_count": 1996,
+    "protein_card_v2_count": 1996,
+    "interaction_card_v2_count": 1996,
+    "relationship_count": 15
+  },
+  "eval_summary": {
+    "samples": 25,
+    "answer_rate": 1.0,
+    "error_rate": 0.0,
+    "dataset_path": "data/eval_template.jsonl",
+    "output_dir": "reports/latest",
+    "routes": {
+      "csv": 12,
+      "docx": 13
+    },
+    "avg_context_count": 2.92,
+    "avg_top_score": 0.5145,
+    "avg_latency_ms": 43.2184,
+    "avg_gt_char_f1": 0.1878,
+    "avg_answer_keyword_hit_rate": 0.9733,
+    "avg_source_hit_rate": 1.0
+  },
+  "formal_eval_summary": {
+    "samples": 120,
+    "answer_rate": 1.0,
+    "error_rate": 0.0,
+    "dataset_path": "data/eval_packs/formal_eval_pack.jsonl",
+    "output_dir": "reports/formal_eval/latest",
+    "routes": {
+      "csv": 120
+    },
+    "avg_context_count": 1.0,
+    "avg_top_score": 0.6895,
+    "avg_latency_ms": 1444.1298,
+    "avg_gt_char_f1": 0.2459,
+    "avg_answer_keyword_hit_rate": 1.0,
+    "avg_source_hit_rate": 1.0
+  },
+  "extended_eval_summary": {
+    "samples": 300,
+    "answer_rate": 0.9867,
+    "error_rate": 0.0067,
+    "dataset_path": "data/eval_packs/extended_eval_pack.jsonl",
+    "output_dir": "reports/extended_eval/latest",
+    "routes": {
+      "csv": 300
+    },
+    "avg_context_count": 0.9867,
+    "avg_top_score": 0.6875,
+    "avg_latency_ms": 956.7837,
+    "avg_gt_char_f1": 0.2502,
+    "avg_answer_keyword_hit_rate": 0.9933,
+    "avg_source_hit_rate": 0.9933
+  },
+  "artifacts": {
+    "data_governance": "<local_repo_path>\\docs\\DATA_GOVERNANCE.md",
+    "eval_summary": "<local_repo_path>\\reports\\latest\\offline_eval_summary.json",
+    "eval_slice_summary": "<local_repo_path>\\reports\\latest\\offline_eval_slice_summary.json",
+    "formal_eval_summary": "<local_repo_path>\\reports\\formal_eval\\latest\\offline_eval_summary.json",
+    "formal_eval_slice_summary": "<local_repo_path>\\reports\\formal_eval\\latest\\offline_eval_slice_summary.json",
+    "extended_eval_summary": "<local_repo_path>\\reports\\extended_eval\\latest\\offline_eval_summary.json",
+    "extended_eval_slice_summary": "<local_repo_path>\\reports\\extended_eval\\latest\\offline_eval_slice_summary.json",
+    "formal_eval_pack_manifest": "<local_repo_path>\\data\\eval_packs\\formal_eval_pack_manifest.json",
+    "five_minute_demo": "<local_repo_path>\\docs\\FIVE_MINUTE_DEMO.md",
+    "quickstart_script": "<local_repo_path>\\scripts\\bootstrap_sample_demo.ps1",
+    "ci_workflow": "<local_repo_path>\\.github\\workflows\\fbbp-rag-release-gate.yml",
+    "docker_compose": "<local_repo_path>\\docker-compose.yml"
+  }
+}

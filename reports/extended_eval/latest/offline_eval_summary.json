@@ -1,0 +1,16 @@
+{
+  "samples": 300,
+  "answer_rate": 0.99,
+  "error_rate": 0.0033,
+  "dataset_path": "data/eval_packs/extended_eval_pack.jsonl",
+  "output_dir": "reports/extended_eval/latest",
+  "routes": {
+    "csv": 300
+  },
+  "avg_context_count": 0.99,
+  "avg_top_score": 0.6882,
+  "avg_latency_ms": 926.0828,
+  "avg_gt_char_f1": 0.2508,
+  "avg_answer_keyword_hit_rate": 0.9933,
+  "avg_source_hit_rate": 0.9933
+}

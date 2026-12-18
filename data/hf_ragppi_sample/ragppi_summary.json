@@ -1,0 +1,8 @@
+{
+  "dataset": "ragppi",
+  "rows": 50,
+  "ingest_csv": "llm-rag-knowledge-base\\data\\hf_ragppi_sample\\ragppi_ingest.csv",
+  "eval_jsonl": "llm-rag-knowledge-base\\data\\hf_ragppi_sample\\ragppi_eval.jsonl",
+  "preview_json": "llm-rag-knowledge-base\\data\\hf_ragppi_sample\\ragppi_preview.json",
+  "hf_endpoint": "https://hf-mirror.com"
+}

@@ -1,0 +1,25 @@
+{
+  "dataset": "<local_repo_path>\\data\\eval_packs\\semantic_abstract_eval_pack.jsonl",
+  "samples": 10,
+  "accuracy": 0.3,
+  "avg_latency_ms": 5218.37,
+  "confusion": [
+    {
+      "expected": "interaction-centered",
+      "predicted": "interaction-centered",
+      "count": 3
+    },
+    {
+      "expected": "interaction-centered",
+      "predicted": "protein-centered",
+      "count": 7
+    }
+  ],
+  "by_tag": [
+    {
+      "tag_group": "interaction-centered",
+      "samples": 10,
+      "accuracy": 0.3
+    }
+  ]
+}

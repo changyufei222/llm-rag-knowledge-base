@@ -1,0 +1,93 @@
+{
+  "summary": {
+    "samples": 12,
+    "answer_keyword_hit_rate_avg": 0.7222,
+    "source_hit_rate_avg": 0.0
+  },
+  "results": [
+    {
+      "row_id": 1,
+      "question": "What is reported about the interaction between KLK7 and CDSN? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 0.0,
+      "answer": "Based solely on the provided evidence, I cannot confirm the details of the interaction between KLK7 and CDSN or its biological significance. The compressed evidence prompt contains a digest from a source labeled \"RAGPPI interaction abstract\" that lists KLK7 and CDSN [1], but the full description of their interaction and its significance is not included in the context provided to me. The grounded draft answer describes a proteolytic cleavage mechanism, but this specific information is not contained within the cited evidence digests [1][2]. Therefore, I don't know."
+    },
+    {
+      "row_id": 2,
+      "question": "What is reported about the interaction between MED15 and sbp-1? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 0.0,
+      "answer": "Based solely on the provided evidence:\n\nThe interaction between MED15 and sbp-1 (a sterol regulatory element binding protein/SREBP) activates target genes for cholesterol and fatty acid homeostasis [1]. The evidence does not contain the specific biological consequences (e.g., fat storage, infertility, rescue by oleic acid) mentioned in the draft answer."
+    },
+    {
+      "row_id": 3,
+      "question": "What is reported about the interaction between CET1 and CEG1? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 0.0,
+      "answer": "The provided evidence only states that the yeast mRNA capping enzyme is composed of two subunits: the alpha subunit (mRNA guanylyltransferase) and the beta subunit (RNA 5'...), with CET1 and CEG1 implied as these components [1]. The context does not contain specific details about the nature of their interaction or its biological significance. The grounded draft answer contains information not present in the compressed evidence prompt (e.g., specific enzymatic activities, functional necessity for growth), so it cannot be used.\n\nTherefore, based solely on the provided context, I don't know the reported details about the CET1-CEG1 interaction or its biological significance."
+    },
+    {
+      "row_id": 4,
+      "question": "What is reported about the interaction between Blos1 and Rab11? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 0.0,
+      "answer": "Based solely on the provided evidence, the interaction between Blos1 and Rab11 is not described in the context. The evidence digest [1] only lists \"Blos1>Rab11\" as an abstracted interaction pair within a dataset (RAGPPI_Set_4) and provides a general description of the BLOC-1 complex, but it contains no details about the nature or significance of this specific interaction. The second source [2] discusses a different protein (\"Protein still life, isoform SIF type 1\" in *Drosophila*) and does not mention Blos1 or Rab11 in the provided snippet. Therefore, I don't know what is reported about their interaction or its biological significance."
+    },
+    {
+      "row_id": 5,
+      "question": "What is reported about the interaction between rev and DDX21? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 0.0,
+      "answer": "Based solely on the provided evidence, the interaction between Rev and DDX21 is noted, but no details on the biological significance are included in the given context [1]. The grounded draft answer contains claims not found in the compressed evidence prompt and therefore cannot be used."
+    },
+    {
+      "row_id": 6,
+      "question": "What is reported about the interaction between ASF1 and BDF1? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 0.0,
+      "answer": "The provided evidence does not contain specific details about an interaction between ASF1 and BDF1. The context digest [1] lists an interaction \"ASF1>BDF1\" but provides no description or biological significance. The other source [2] discusses a different protein (Homer protein homolog 1) and is not relevant to the question.\n\nTherefore, based solely on the given evidence, I cannot summarize the reported interaction or its biological significance."
+    },
+    {
+      "row_id": 7,
+      "question": "What is reported about the interaction between tan and Asx? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 0.0,
+      "answer": "Based on the provided evidence, there is no information about an interaction between \"tan\" and \"Asx\" [1][2]. The evidence digest for RAGPPI_Set_7 mentions \"tan\" but does not describe any interaction with \"Asx\" [1]. Therefore, I don't know."
+    },
+    {
+      "row_id": 8,
+      "question": "What is reported about the interaction between ABCC8 and KCNJ11? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 0.0,
+      "answer": "Based solely on the provided evidence, there is no specific information about the interaction between ABCC8 and KCNJ11. The compressed evidence prompt contains a reference to the interaction [1], but the accompanying context digest does not provide any details about the nature or biological significance of the interaction. The provided \"Grounded Draft Answer\" describes specific mechanistic details, but these details are not found in the cited evidence sources [1] or [2]. Therefore, I cannot confirm the summary in the draft answer.\n\nAnswer: I do not know what is reported about this interaction based on the given context."
+    },
+    {
+      "row_id": 9,
+      "question": "What is reported about the interaction between wip-1 and wsp-1? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 0.0,
+      "answer": "Based solely on the provided evidence, I cannot confirm the details in the grounded draft answer.\n\nThe evidence states that mammalian WASP/N-WASP proteins (which the canonical name 'wip-1' is associated with) are involved in actin cytoskeleton reorganization [1]. However, the specific interaction partner 'wsp-1' is not detailed in the provided context digests [1][2]. The second source [2] discusses a different protein (Vasodilator-stimulated phosphoprotein in *Canis lupus familiaris*) and does not mention WSP-1 or an interaction with WIP-1.\n\nTherefore, I do not know the reported details or biological significance of an interaction between wip-1 and wsp-1 from this evidence."
+    },
+    {
+      "row_id": 10,
+      "question": "What is reported about the interaction between MSS116 and RPO41? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 0.0,
+      "answer": "Based solely on the provided evidence, the details of the interaction between MSS116 and RPO41 and its biological significance are not known.\n\nThe context digest [1] only states that MSS116 is a DEAD box protein implicated in gene expression regulation and is listed in an interaction set with RPO41, but provides no specific details about their interaction or its significance. The other source [2] discusses an entirely different protein and interaction. Therefore, a summary cannot be provided."
+    },
+    {
+      "row_id": 11,
+      "question": "What is reported about the interaction between ytr and Tsp68C? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 0.0,
+      "answer": "I don't know. The provided evidence does not contain the specific information about an interaction between 'ytr' and 'Tsp68C' or its biological significance as described in the grounded draft answer. The evidence only shows a general mention of 'ytr' as a tetraspanin [1] and a separate, unrelated entry for a Nanobody named \"clone 68\" [2]."
+    },
+    {
+      "row_id": 12,
+      "question": "What is reported about the interaction between SPC110 and CMD1? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 0.0,
+      "answer": "The provided evidence does not contain information on an interaction between SPC110 and CMD1. The context digest [1] mentions an interaction abstract for \"SPC110>CMD1\" but does not provide any details or biological significance. The other source [2] refers to an unrelated cyclotide protein. Therefore, I cannot summarize the reported interaction or its significance."
+    }
+  ]
+}

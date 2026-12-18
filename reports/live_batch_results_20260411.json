@@ -1,0 +1,1067 @@
+{
+  "count": 3,
+  "completed": 3,
+  "error_count": 0,
+  "max_concurrency": 1,
+  "results": [
+    {
+      "index": 0,
+      "ok": true,
+      "elapsed_ms": 335900.31,
+      "request": {
+        "query": "What is reported about the interaction between KLK7 and CDSN?",
+        "engine": "langgraph",
+        "include_reasoning_steps": true,
+        "enable_prompt_compression": true,
+        "enable_online_quality_monitoring": true
+      },
+      "response": {
+        "query": "What is reported about the interaction between KLK7 and CDSN?",
+        "record_type": null,
+        "route": "interaction-centered",
+        "filters": [],
+        "top_k": 5,
+        "engine": "langgraph",
+        "answer_mode": "openai",
+        "answer": "I don't know. The provided context does not contain any information about an interaction between KLK7 and CDSN. The structured evidence and interaction cards discuss other proteins and interactions, such as Cyclotide Mela-7 (INT-01317), Cycloviolacin O7 (INT-01822), and a CD4-binding Adnectin (INT-00266) [1][2][3].",
+        "result_count": 5,
+        "results": [
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-01317",
+            "score": 0.26231733191299506,
+            "excerpt": "Interaction Centered Card: INT-01317\nIdentity\n- Interaction ID: INT-01317\n- Domain Id: TBP-00700\nProtein Context\n- Canonical Name: Cyclotide Mela-7\nDomain Context\n- Domain Name: Cyclotide Mela-7\n- Sequence: GLPTCGETCFKGKCYTPGCSCSYPICKKN\n- Is Engineered: No\n- Scaffold Type: cyclotide\n- Development Stage: Unknown\nAffinity Summary\n- INT-01317: n/a  (unknown)\nEvidence Trace\n- Tables: interactions, dom",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2.remaining",
+              "protein_id": "PROT-00700",
+              "interaction_id": "INT-01317"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-01822",
+            "score": 0.25638001523137416,
+            "excerpt": "Interaction Centered Card: INT-01822\nIdentity\n- Interaction ID: INT-01822\n- Domain Id: TBP-02297\nProtein Context\n- Canonical Name: Cycloviolacin O7\nDomain Context\n- Domain Name: Cycloviolacin O7\n- Sequence: SIPCGESCVWIPCTITALAGCKCKSKVCYN\n- Is Engineered: No\n- Scaffold Type: cyclotide\n- Development Stage: Unknown\nAffinity Summary\n- INT-01822: n/a  (unknown)\nEvidence Trace\n- Tables: interactions, do",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2.remaining",
+              "protein_id": "PROT-02297",
+              "interaction_id": "INT-01822"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-00266",
+            "score": 0.25892381210497445,
+            "excerpt": "Interaction Centered Card: INT-00266\nIdentity\n- Interaction ID: INT-00266\n- Domain Id: TBP-00960\n- Source Id: SRC-00169\n- Is Inhibitory: Yes\nProtein Context\n- Canonical Name: 10Fn3\n- Organism: Homo sapiens\n- Description: Discovery and Characterization of a Novel CD4-Binding Adnectin with Potent Anti-HIV Activity\nDomain Context\n- Source Id: SRC-00169\n- Domain Name: 2886_C08\n- Sequence: SDVPRDLEVVAA",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2",
+              "protein_id": "PROT-00960",
+              "interaction_id": "INT-00266"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-00557",
+            "score": 0.25724749478727826,
+            "excerpt": "Interaction Centered Card: INT-00557\nIdentity\n- Interaction ID: INT-00557\n- Domain Id: TBP-01511\n- Is Inhibitory: Yes\nProtein Context\n- Canonical Name: LACI-K1\n- Organism: Homo sapiens\n- Description: Kalikrein-hemmende Kunitzdomänenproteine und Nukleinsäuren, die diese codieren\nDomain Context\n- Domain Name: KK2/#11\n- Sequence: MHSFCAFKADDGPCRAAHPRWFFNIFTRQCEEFSYGGCGGNQNRFESLEECKKMCTRD\n- Is Enginee",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2",
+              "protein_id": "PROT-01511",
+              "interaction_id": "INT-00557"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-00267",
+            "score": 0.25679269054023324,
+            "excerpt": "Interaction Centered Card: INT-00267\nIdentity\n- Interaction ID: INT-00267\n- Domain Id: TBP-00962\n- Source Id: SRC-00170\n- Is Inhibitory: Yes\nProtein Context\n- Canonical Name: 10Fn3\n- Organism: Homo sapiens\n- Description: Contains C-terminal His-tag\nDomain Context\n- Source Id: SRC-00170\n- Domain Name: 1459D05\n- Sequence: GVSDVPRDLEVVAATPTSLLISWPPPSHGYGYYRITYGETGGNSPVQEFTVPPGKGTATISGLKPGVDYTITVYAVEY",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2",
+              "protein_id": "PROT-00962",
+              "interaction_id": "INT-00267"
+            }
+          }
+        ],
+        "diagnostics": {
+          "stage_timings_ms": {
+            "planner": 397.03,
+            "retrieval": 68292.28,
+            "answer": 19404.46,
+            "quality_checks": 0.08
+          },
+          "route_info": {
+            "route": "interaction-centered",
+            "query_center": "interaction",
+            "record_type": "jsonl"
+          },
+          "result_count": 5,
+          "quality_passed": true,
+          "compression": {
+            "used": false,
+            "status": "skipped",
+            "pre_tokens": 209,
+            "post_tokens": 209,
+            "preserved_tokens": [
+              "Cyclotide Mela-7",
+              "INT-01317",
+              "PROT-00700",
+              "affinity_data",
+              "AFF-01317",
+              "cmc_data",
+              "CMC-01317",
+              "TBP-00700",
+              "Predicted soluble expression in E. coli by sequence-model consensus (SoluProt, CamSol). A3D does not add a positive aggregation signal.",
+              "High"
+            ],
+            "threshold_tokens": 120
+          },
+          "monitoring": {
+            "event_emitted": true,
+            "alert_count": 1,
+            "alerts_emitted": true,
+            "total_latency_ms": 88093.85,
+            "alert_types": [
+              "latency"
+            ]
+          }
+        },
+        "reasoning_steps": [
+          {
+            "step_type": "planner",
+            "status": "ok",
+            "summary": "Selected route interaction-centered for the incoming query.",
+            "data": {
+              "route": "interaction-centered",
+              "query_center": "interaction",
+              "record_type": "jsonl"
+            }
+          },
+          {
+            "step_type": "anchor_resolution",
+            "status": "ok",
+            "summary": "Resolved anchor identifiers for the interaction query.",
+            "data": {
+              "query_center": "interaction",
+              "interaction_id": "INT-01317",
+              "protein_id": "PROT-00700",
+              "protein_display_name": "Cyclotide Mela-7"
+            }
+          },
+          {
+            "step_type": "worker_evidence_fetch",
+            "status": "ok",
+            "summary": "Fetched 5 contexts and 6 related tables.",
+            "data": {
+              "context_count": 5,
+              "table_names": [
+                "affinity_data",
+                "cmc_data",
+                "domains",
+                "interactions",
+                "proteins",
+                "structural_info"
+              ]
+            }
+          },
+          {
+            "step_type": "solver_synthesis",
+            "status": "ok",
+            "summary": "Generated the final structured answer from the assembled evidence bundle.",
+            "data": {
+              "answer_mode": "openai",
+              "answer_preview": "I don't know. The provided context does not contain any information about an interaction between KLK7 and CDSN. The stru"
+            }
+          },
+          {
+            "step_type": "quality_checks",
+            "status": "ok",
+            "summary": "Recorded the local answer-quality checks for this response.",
+            "data": {
+              "passed": true,
+              "failed_checks": [],
+              "checks": [
+                {
+                  "name": "human_readable_entity_name",
+                  "passed": true,
+                  "details": {
+                    "protein_id": "PROT-00700",
+                    "protein_display_name": "Cyclotide Mela-7"
+                  }
+                },
+                {
+                  "name": "reasoning_trace_complete",
+                  "passed": true,
+                  "details": {
+                    "required_step_types": [
+                      "anchor_resolution",
+                      "planner",
+                      "quality_checks",
+                      "solver_synthesis",
+                      "worker_evidence_fetch"
+                    ],
+                    "observed_step_types": [
+                      "anchor_resolution",
+                      "planner",
+                      "quality_checks",
+                      "solver_synthesis",
+                      "worker_evidence_fetch"
+                    ]
+                  }
+                },
+                {
+                  "name": "answer_evidence_alignment",
+                  "passed": true,
+                  "details": {
+                    "expected_tokens": []
+                  }
+                },
+                {
+                  "name": "compression_preservation",
+                  "passed": true,
+                  "details": {
+                    "status": "skipped"
+                  }
+                },
+                {
+                  "name": "document_constraint_alignment",
+                  "passed": true,
+                  "details": {
+                    "required_terms": []
+                  }
+                },
+                {
+                  "name": "citation_field_correctness",
+                  "passed": true,
+                  "details": {
+                    "required": false,
+                    "required_terms": []
+                  }
+                },
+                {
+                  "name": "cross_table_join_consistency",
+                  "passed": true,
+                  "details": {
+                    "mismatch_count": 0,
+                    "mismatches": []
+                  }
+                },
+                {
+                  "name": "multi_hop_anchor_alignment",
+                  "passed": true,
+                  "details": {
+                    "required_tokens": [
+                      "INT-01317",
+                      "Cyclotide Mela-7",
+                      "Cyclotide Mela-7",
+                      "TBP-00700"
+                    ]
+                  }
+                },
+                {
+                  "name": "conflicting_evidence_handling",
+                  "passed": true,
+                  "details": {
+                    "conflict_count": 0,
+                    "conflicts": []
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "quality_checks": {
+          "passed": true,
+          "failed_checks": [],
+          "checks": [
+            {
+              "name": "human_readable_entity_name",
+              "passed": true,
+              "details": {
+                "protein_id": "PROT-00700",
+                "protein_display_name": "Cyclotide Mela-7"
+              }
+            },
+            {
+              "name": "reasoning_trace_complete",
+              "passed": true,
+              "details": {
+                "required_step_types": [
+                  "anchor_resolution",
+                  "planner",
+                  "quality_checks",
+                  "solver_synthesis",
+                  "worker_evidence_fetch"
+                ],
+                "observed_step_types": [
+                  "anchor_resolution",
+                  "planner",
+                  "quality_checks",
+                  "solver_synthesis",
+                  "worker_evidence_fetch"
+                ]
+              }
+            },
+            {
+              "name": "answer_evidence_alignment",
+              "passed": true,
+              "details": {
+                "expected_tokens": []
+              }
+            },
+            {
+              "name": "compression_preservation",
+              "passed": true,
+              "details": {
+                "status": "skipped"
+              }
+            },
+            {
+              "name": "document_constraint_alignment",
+              "passed": true,
+              "details": {
+                "required_terms": []
+              }
+            },
+            {
+              "name": "citation_field_correctness",
+              "passed": true,
+              "details": {
+                "required": false,
+                "required_terms": []
+              }
+            },
+            {
+              "name": "cross_table_join_consistency",
+              "passed": true,
+              "details": {
+                "mismatch_count": 0,
+                "mismatches": []
+              }
+            },
+            {
+              "name": "multi_hop_anchor_alignment",
+              "passed": true,
+              "details": {
+                "required_tokens": [
+                  "INT-01317",
+                  "Cyclotide Mela-7",
+                  "Cyclotide Mela-7",
+                  "TBP-00700"
+                ]
+              }
+            },
+            {
+              "name": "conflicting_evidence_handling",
+              "passed": true,
+              "details": {
+                "conflict_count": 0,
+                "conflicts": []
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 1,
+      "ok": true,
+      "elapsed_ms": 335915.48,
+      "request": {
+        "query": "What is reported about the interaction between KLK7 and CDSN?",
+        "engine": "langgraph",
+        "include_reasoning_steps": true,
+        "enable_prompt_compression": true,
+        "enable_online_quality_monitoring": true
+      },
+      "response": {
+        "query": "What is reported about the interaction between KLK7 and CDSN?",
+        "record_type": null,
+        "route": "interaction-centered",
+        "filters": [],
+        "top_k": 5,
+        "engine": "langgraph",
+        "answer_mode": "openai",
+        "answer": "I don't know. The provided context does not contain any information about an interaction between KLK7 and CDSN. The structured evidence and interaction cards discuss other proteins and interactions, such as Cyclotide Mela-7 (INT-01317), Cycloviolacin O7 (INT-01822), and a CD4-binding Adnectin (INT-00266) [1][2][3].",
+        "result_count": 5,
+        "results": [
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-01317",
+            "score": 0.26231733191299506,
+            "excerpt": "Interaction Centered Card: INT-01317\nIdentity\n- Interaction ID: INT-01317\n- Domain Id: TBP-00700\nProtein Context\n- Canonical Name: Cyclotide Mela-7\nDomain Context\n- Domain Name: Cyclotide Mela-7\n- Sequence: GLPTCGETCFKGKCYTPGCSCSYPICKKN\n- Is Engineered: No\n- Scaffold Type: cyclotide\n- Development Stage: Unknown\nAffinity Summary\n- INT-01317: n/a  (unknown)\nEvidence Trace\n- Tables: interactions, dom",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2.remaining",
+              "protein_id": "PROT-00700",
+              "interaction_id": "INT-01317"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-01822",
+            "score": 0.25638001523137416,
+            "excerpt": "Interaction Centered Card: INT-01822\nIdentity\n- Interaction ID: INT-01822\n- Domain Id: TBP-02297\nProtein Context\n- Canonical Name: Cycloviolacin O7\nDomain Context\n- Domain Name: Cycloviolacin O7\n- Sequence: SIPCGESCVWIPCTITALAGCKCKSKVCYN\n- Is Engineered: No\n- Scaffold Type: cyclotide\n- Development Stage: Unknown\nAffinity Summary\n- INT-01822: n/a  (unknown)\nEvidence Trace\n- Tables: interactions, do",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2.remaining",
+              "protein_id": "PROT-02297",
+              "interaction_id": "INT-01822"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-00266",
+            "score": 0.25892381210497445,
+            "excerpt": "Interaction Centered Card: INT-00266\nIdentity\n- Interaction ID: INT-00266\n- Domain Id: TBP-00960\n- Source Id: SRC-00169\n- Is Inhibitory: Yes\nProtein Context\n- Canonical Name: 10Fn3\n- Organism: Homo sapiens\n- Description: Discovery and Characterization of a Novel CD4-Binding Adnectin with Potent Anti-HIV Activity\nDomain Context\n- Source Id: SRC-00169\n- Domain Name: 2886_C08\n- Sequence: SDVPRDLEVVAA",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2",
+              "protein_id": "PROT-00960",
+              "interaction_id": "INT-00266"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-00557",
+            "score": 0.25724749478727826,
+            "excerpt": "Interaction Centered Card: INT-00557\nIdentity\n- Interaction ID: INT-00557\n- Domain Id: TBP-01511\n- Is Inhibitory: Yes\nProtein Context\n- Canonical Name: LACI-K1\n- Organism: Homo sapiens\n- Description: Kalikrein-hemmende Kunitzdomänenproteine und Nukleinsäuren, die diese codieren\nDomain Context\n- Domain Name: KK2/#11\n- Sequence: MHSFCAFKADDGPCRAAHPRWFFNIFTRQCEEFSYGGCGGNQNRFESLEECKKMCTRD\n- Is Enginee",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2",
+              "protein_id": "PROT-01511",
+              "interaction_id": "INT-00557"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-00267",
+            "score": 0.25679269054023324,
+            "excerpt": "Interaction Centered Card: INT-00267\nIdentity\n- Interaction ID: INT-00267\n- Domain Id: TBP-00962\n- Source Id: SRC-00170\n- Is Inhibitory: Yes\nProtein Context\n- Canonical Name: 10Fn3\n- Organism: Homo sapiens\n- Description: Contains C-terminal His-tag\nDomain Context\n- Source Id: SRC-00170\n- Domain Name: 1459D05\n- Sequence: GVSDVPRDLEVVAATPTSLLISWPPPSHGYGYYRITYGETGGNSPVQEFTVPPGKGTATISGLKPGVDYTITVYAVEY",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2",
+              "protein_id": "PROT-00962",
+              "interaction_id": "INT-00267"
+            }
+          }
+        ],
+        "diagnostics": {
+          "stage_timings_ms": {
+            "planner": 397.03,
+            "retrieval": 68292.28,
+            "answer": 19404.46,
+            "quality_checks": 0.08,
+            "cache_lookup": 0.0
+          },
+          "route_info": {
+            "route": "interaction-centered",
+            "query_center": "interaction",
+            "record_type": "jsonl"
+          },
+          "result_count": 5,
+          "quality_passed": true,
+          "compression": {
+            "used": false,
+            "status": "skipped",
+            "pre_tokens": 209,
+            "post_tokens": 209,
+            "preserved_tokens": [
+              "Cyclotide Mela-7",
+              "INT-01317",
+              "PROT-00700",
+              "affinity_data",
+              "AFF-01317",
+              "cmc_data",
+              "CMC-01317",
+              "TBP-00700",
+              "Predicted soluble expression in E. coli by sequence-model consensus (SoluProt, CamSol). A3D does not add a positive aggregation signal.",
+              "High"
+            ],
+            "threshold_tokens": 120
+          },
+          "served_from_cache": true,
+          "providers": {
+            "embedding_provider": "bge_m3",
+            "reranker_provider": "flagembedding",
+            "llm_provider": "openai",
+            "answer_mode": "openai"
+          },
+          "engine": "langgraph",
+          "cache": {
+            "query": "hit"
+          },
+          "monitoring": {
+            "event_emitted": true,
+            "alert_count": 1,
+            "alerts_emitted": true,
+            "total_latency_ms": 88093.85,
+            "alert_types": [
+              "latency"
+            ]
+          }
+        },
+        "reasoning_steps": [
+          {
+            "step_type": "planner",
+            "status": "ok",
+            "summary": "Selected route interaction-centered for the incoming query.",
+            "data": {
+              "route": "interaction-centered",
+              "query_center": "interaction",
+              "record_type": "jsonl"
+            }
+          },
+          {
+            "step_type": "anchor_resolution",
+            "status": "ok",
+            "summary": "Resolved anchor identifiers for the interaction query.",
+            "data": {
+              "query_center": "interaction",
+              "interaction_id": "INT-01317",
+              "protein_id": "PROT-00700",
+              "protein_display_name": "Cyclotide Mela-7"
+            }
+          },
+          {
+            "step_type": "worker_evidence_fetch",
+            "status": "ok",
+            "summary": "Fetched 5 contexts and 6 related tables.",
+            "data": {
+              "context_count": 5,
+              "table_names": [
+                "affinity_data",
+                "cmc_data",
+                "domains",
+                "interactions",
+                "proteins",
+                "structural_info"
+              ]
+            }
+          },
+          {
+            "step_type": "solver_synthesis",
+            "status": "ok",
+            "summary": "Generated the final structured answer from the assembled evidence bundle.",
+            "data": {
+              "answer_mode": "openai",
+              "answer_preview": "I don't know. The provided context does not contain any information about an interaction between KLK7 and CDSN. The stru"
+            }
+          },
+          {
+            "step_type": "quality_checks",
+            "status": "ok",
+            "summary": "Recorded the local answer-quality checks for this response.",
+            "data": {
+              "passed": true,
+              "failed_checks": [],
+              "checks": [
+                {
+                  "name": "human_readable_entity_name",
+                  "passed": true,
+                  "details": {
+                    "protein_id": "PROT-00700",
+                    "protein_display_name": "Cyclotide Mela-7"
+                  }
+                },
+                {
+                  "name": "reasoning_trace_complete",
+                  "passed": true,
+                  "details": {
+                    "required_step_types": [
+                      "anchor_resolution",
+                      "planner",
+                      "quality_checks",
+                      "solver_synthesis",
+                      "worker_evidence_fetch"
+                    ],
+                    "observed_step_types": [
+                      "anchor_resolution",
+                      "planner",
+                      "quality_checks",
+                      "solver_synthesis",
+                      "worker_evidence_fetch"
+                    ]
+                  }
+                },
+                {
+                  "name": "answer_evidence_alignment",
+                  "passed": true,
+                  "details": {
+                    "expected_tokens": []
+                  }
+                },
+                {
+                  "name": "compression_preservation",
+                  "passed": true,
+                  "details": {
+                    "status": "skipped"
+                  }
+                },
+                {
+                  "name": "document_constraint_alignment",
+                  "passed": true,
+                  "details": {
+                    "required_terms": []
+                  }
+                },
+                {
+                  "name": "citation_field_correctness",
+                  "passed": true,
+                  "details": {
+                    "required": false,
+                    "required_terms": []
+                  }
+                },
+                {
+                  "name": "cross_table_join_consistency",
+                  "passed": true,
+                  "details": {
+                    "mismatch_count": 0,
+                    "mismatches": []
+                  }
+                },
+                {
+                  "name": "multi_hop_anchor_alignment",
+                  "passed": true,
+                  "details": {
+                    "required_tokens": [
+                      "INT-01317",
+                      "Cyclotide Mela-7",
+                      "Cyclotide Mela-7",
+                      "TBP-00700"
+                    ]
+                  }
+                },
+                {
+                  "name": "conflicting_evidence_handling",
+                  "passed": true,
+                  "details": {
+                    "conflict_count": 0,
+                    "conflicts": []
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "quality_checks": {
+          "passed": true,
+          "failed_checks": [],
+          "checks": [
+            {
+              "name": "human_readable_entity_name",
+              "passed": true,
+              "details": {
+                "protein_id": "PROT-00700",
+                "protein_display_name": "Cyclotide Mela-7"
+              }
+            },
+            {
+              "name": "reasoning_trace_complete",
+              "passed": true,
+              "details": {
+                "required_step_types": [
+                  "anchor_resolution",
+                  "planner",
+                  "quality_checks",
+                  "solver_synthesis",
+                  "worker_evidence_fetch"
+                ],
+                "observed_step_types": [
+                  "anchor_resolution",
+                  "planner",
+                  "quality_checks",
+                  "solver_synthesis",
+                  "worker_evidence_fetch"
+                ]
+              }
+            },
+            {
+              "name": "answer_evidence_alignment",
+              "passed": true,
+              "details": {
+                "expected_tokens": []
+              }
+            },
+            {
+              "name": "compression_preservation",
+              "passed": true,
+              "details": {
+                "status": "skipped"
+              }
+            },
+            {
+              "name": "document_constraint_alignment",
+              "passed": true,
+              "details": {
+                "required_terms": []
+              }
+            },
+            {
+              "name": "citation_field_correctness",
+              "passed": true,
+              "details": {
+                "required": false,
+                "required_terms": []
+              }
+            },
+            {
+              "name": "cross_table_join_consistency",
+              "passed": true,
+              "details": {
+                "mismatch_count": 0,
+                "mismatches": []
+              }
+            },
+            {
+              "name": "multi_hop_anchor_alignment",
+              "passed": true,
+              "details": {
+                "required_tokens": [
+                  "INT-01317",
+                  "Cyclotide Mela-7",
+                  "Cyclotide Mela-7",
+                  "TBP-00700"
+                ]
+              }
+            },
+            {
+              "name": "conflicting_evidence_handling",
+              "passed": true,
+              "details": {
+                "conflict_count": 0,
+                "conflicts": []
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 2,
+      "ok": true,
+      "elapsed_ms": 344957.46,
+      "request": {
+        "query": "Why was the FBTP sample workflow created?",
+        "record_type": "docx",
+        "engine": "langgraph",
+        "include_reasoning_steps": true,
+        "enable_prompt_compression": true,
+        "enable_online_quality_monitoring": true
+      },
+      "response": {
+        "query": "Why was the FBTP sample workflow created?",
+        "record_type": "docx",
+        "route": "doc",
+        "filters": [],
+        "top_k": 5,
+        "engine": "langgraph",
+        "answer_mode": "openai",
+        "answer": "The FBTP sample workflow was created to unify structured binder cards, methodology notes, and citation evidence into one retrieval layer for question answering and evaluation [1].",
+        "result_count": 1,
+        "results": [
+          {
+            "source": "fbtp_methodology_sample.docx",
+            "chunk_id": "docx_0",
+            "score": 0.35,
+            "excerpt": "FBTP Sample Methodology\nThe FBTP sample workflow was created to unify structured binder cards, methodology notes, and citation evidence into one retrieval layer for question answering and evaluation.\nBefore a structure is used as evidence, the sample workflow checks three PDB quality metrics: resolution, R-free, and clashscore.\nThe sample workflow describes backbone flexibility with three signals:",
+            "metadata": {
+              "record_type": "docx"
+            }
+          }
+        ],
+        "diagnostics": {
+          "stage_timings_ms": {
+            "planner": 0.0,
+            "retrieval": 2631.89,
+            "answer": 6374.69,
+            "quality_checks": 0.08
+          },
+          "route_info": {
+            "route": "doc",
+            "query_center": null,
+            "record_type": "docx"
+          },
+          "result_count": 1,
+          "quality_passed": true,
+          "compression": {
+            "used": false,
+            "status": "skipped",
+            "pre_tokens": 51,
+            "post_tokens": 51,
+            "preserved_tokens": [],
+            "threshold_tokens": 120
+          },
+          "monitoring": {
+            "event_emitted": true,
+            "alert_count": 1,
+            "alerts_emitted": true,
+            "total_latency_ms": 9006.66,
+            "alert_types": [
+              "latency"
+            ]
+          }
+        },
+        "reasoning_steps": [
+          {
+            "step_type": "planner",
+            "status": "ok",
+            "summary": "Selected route doc for the incoming query.",
+            "data": {
+              "route": "doc",
+              "query_center": null,
+              "record_type": "docx"
+            }
+          },
+          {
+            "step_type": "anchor_resolution",
+            "status": "ok",
+            "summary": "Resolved anchor identifiers for the unknown query.",
+            "data": {
+              "query_center": null,
+              "interaction_id": null,
+              "protein_id": null,
+              "protein_display_name": null
+            }
+          },
+          {
+            "step_type": "worker_evidence_fetch",
+            "status": "ok",
+            "summary": "Fetched 1 contexts and 0 related tables.",
+            "data": {
+              "context_count": 1,
+              "table_names": []
+            }
+          },
+          {
+            "step_type": "solver_synthesis",
+            "status": "ok",
+            "summary": "Generated the final structured answer from the assembled evidence bundle.",
+            "data": {
+              "answer_mode": "openai",
+              "answer_preview": "The FBTP sample workflow was created to unify structured binder cards, methodology notes, and citation evidence into one"
+            }
+          },
+          {
+            "step_type": "quality_checks",
+            "status": "ok",
+            "summary": "Recorded the local answer-quality checks for this response.",
+            "data": {
+              "passed": true,
+              "failed_checks": [],
+              "checks": [
+                {
+                  "name": "human_readable_entity_name",
+                  "passed": true,
+                  "details": {
+                    "protein_id": "",
+                    "protein_display_name": ""
+                  }
+                },
+                {
+                  "name": "reasoning_trace_complete",
+                  "passed": true,
+                  "details": {
+                    "required_step_types": [
+                      "anchor_resolution",
+                      "planner",
+                      "quality_checks",
+                      "solver_synthesis",
+                      "worker_evidence_fetch"
+                    ],
+                    "observed_step_types": [
+                      "anchor_resolution",
+                      "planner",
+                      "quality_checks",
+                      "solver_synthesis",
+                      "worker_evidence_fetch"
+                    ]
+                  }
+                },
+                {
+                  "name": "answer_evidence_alignment",
+                  "passed": true,
+                  "details": {
+                    "expected_tokens": []
+                  }
+                },
+                {
+                  "name": "compression_preservation",
+                  "passed": true,
+                  "details": {
+                    "status": "skipped"
+                  }
+                },
+                {
+                  "name": "document_constraint_alignment",
+                  "passed": true,
+                  "details": {
+                    "required_terms": [
+                      "structured binder cards",
+                      "methodology notes",
+                      "citation evidence"
+                    ]
+                  }
+                },
+                {
+                  "name": "citation_field_correctness",
+                  "passed": true,
+                  "details": {
+                    "required": false,
+                    "required_terms": [
+                      "structured binder cards",
+                      "methodology notes",
+                      "citation evidence"
+                    ]
+                  }
+                },
+                {
+                  "name": "cross_table_join_consistency",
+                  "passed": true,
+                  "details": {
+                    "mismatch_count": 0,
+                    "mismatches": []
+                  }
+                },
+                {
+                  "name": "multi_hop_anchor_alignment",
+                  "passed": true,
+                  "details": {
+                    "required_tokens": []
+                  }
+                },
+                {
+                  "name": "conflicting_evidence_handling",
+                  "passed": true,
+                  "details": {
+                    "conflict_count": 0,
+                    "conflicts": []
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "quality_checks": {
+          "passed": true,
+          "failed_checks": [],
+          "checks": [
+            {
+              "name": "human_readable_entity_name",
+              "passed": true,
+              "details": {
+                "protein_id": "",
+                "protein_display_name": ""
+              }
+            },
+            {
+              "name": "reasoning_trace_complete",
+              "passed": true,
+              "details": {
+                "required_step_types": [
+                  "anchor_resolution",
+                  "planner",
+                  "quality_checks",
+                  "solver_synthesis",
+                  "worker_evidence_fetch"
+                ],
+                "observed_step_types": [
+                  "anchor_resolution",
+                  "planner",
+                  "quality_checks",
+                  "solver_synthesis",
+                  "worker_evidence_fetch"
+                ]
+              }
+            },
+            {
+              "name": "answer_evidence_alignment",
+              "passed": true,
+              "details": {
+                "expected_tokens": []
+              }
+            },
+            {
+              "name": "compression_preservation",
+              "passed": true,
+              "details": {
+                "status": "skipped"
+              }
+            },
+            {
+              "name": "document_constraint_alignment",
+              "passed": true,
+              "details": {
+                "required_terms": [
+                  "structured binder cards",
+                  "methodology notes",
+                  "citation evidence"
+                ]
+              }
+            },
+            {
+              "name": "citation_field_correctness",
+              "passed": true,
+              "details": {
+                "required": false,
+                "required_terms": [
+                  "structured binder cards",
+                  "methodology notes",
+                  "citation evidence"
+                ]
+              }
+            },
+            {
+              "name": "cross_table_join_consistency",
+              "passed": true,
+              "details": {
+                "mismatch_count": 0,
+                "mismatches": []
+              }
+            },
+            {
+              "name": "multi_hop_anchor_alignment",
+              "passed": true,
+              "details": {
+                "required_tokens": []
+              }
+            },
+            {
+              "name": "conflicting_evidence_handling",
+              "passed": true,
+              "details": {
+                "conflict_count": 0,
+                "conflicts": []
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "variant": "bm25",
+    "samples": 150,
+    "answer_rate": 1.0,
+    "avg_source_hit_rate": 0.98,
+    "avg_answer_keyword_hit_rate": 0.67,
+    "avg_chunk_hit_rate": 0.7267,
+    "avg_gt_char_f1": 0.1051,
+    "avg_context_count": 5.0,
+    "avg_top_score": 105.6753,
+    "avg_latency_ms": 23.7338
+  },
+  {
+    "variant": "dense",
+    "samples": 150,
+    "answer_rate": 0.8333,
+    "avg_source_hit_rate": 0.32,
+    "avg_answer_keyword_hit_rate": 0.6489,
+    "avg_chunk_hit_rate": 0.1733,
+    "avg_gt_char_f1": 0.197,
+    "avg_context_count": 4.1133,
+    "avg_top_score": 0.727,
+    "avg_latency_ms": 1386.5279
+  },
+  {
+    "variant": "keyword",
+    "samples": 150,
+    "answer_rate": 0.8333,
+    "avg_source_hit_rate": 0.32,
+    "avg_answer_keyword_hit_rate": 0.6733,
+    "avg_chunk_hit_rate": 0.1533,
+    "avg_gt_char_f1": 0.1999,
+    "avg_context_count": 2.8733,
+    "avg_top_score": 0.7622,
+    "avg_latency_ms": 770.4225
+  },
+  {
+    "variant": "hybrid",
+    "samples": 150,
+    "answer_rate": 0.8333,
+    "avg_source_hit_rate": 0.32,
+    "avg_answer_keyword_hit_rate": 0.6844,
+    "avg_chunk_hit_rate": 0.1733,
+    "avg_gt_char_f1": 0.1971,
+    "avg_context_count": 4.1133,
+    "avg_top_score": 0.6455,
+    "avg_latency_ms": 770.0703
+  },
+  {
+    "variant": "hybrid_rerank",
+    "samples": 150,
+    "answer_rate": 0.8333,
+    "avg_source_hit_rate": 0.32,
+    "avg_answer_keyword_hit_rate": 0.7089,
+    "avg_chunk_hit_rate": 0.18,
+    "avg_gt_char_f1": 0.1958,
+    "avg_context_count": 4.1133,
+    "avg_top_score": 0.6343,
+    "avg_latency_ms": 7324.4305
+  }
+]

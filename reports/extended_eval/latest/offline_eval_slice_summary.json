@@ -1,0 +1,130 @@
+{
+  "schema_version": "fbbp.rag.eval_slices.v1",
+  "created_at_utc": "2026-05-04T16:49:55.657208+00:00",
+  "results_path": "<local_repo_path>\\reports\\extended_eval\\latest\\offline_eval_results.jsonl",
+  "overall": {
+    "samples": 300,
+    "answer_rate": 0.9867,
+    "error_rate": 0.0067,
+    "avg_context_count": 0.9867,
+    "avg_top_score": 0.6875,
+    "avg_latency_ms": 956.7837,
+    "avg_gt_char_f1": 0.2502,
+    "avg_answer_keyword_hit_rate": 0.9933,
+    "avg_source_hit_rate": 0.9933
+  },
+  "by_record_type": {
+    "csv": {
+      "samples": 300,
+      "answer_rate": 0.9867,
+      "error_rate": 0.0067,
+      "avg_context_count": 0.9867,
+      "avg_top_score": 0.6875,
+      "avg_latency_ms": 956.7837,
+      "avg_gt_char_f1": 0.2502,
+      "avg_answer_keyword_hit_rate": 0.9933,
+      "avg_source_hit_rate": 0.9933
+    }
+  },
+  "by_tag": {
+    "csv": {
+      "samples": 300,
+      "answer_rate": 0.9867,
+      "error_rate": 0.0067,
+      "avg_context_count": 0.9867,
+      "avg_top_score": 0.6875,
+      "avg_latency_ms": 956.7837,
+      "avg_gt_char_f1": 0.2502,
+      "avg_answer_keyword_hit_rate": 0.9933,
+      "avg_source_hit_rate": 0.9933
+    },
+    "fbbp_formal": {
+      "samples": 300,
+      "answer_rate": 0.9867,
+      "error_rate": 0.0067,
+      "avg_context_count": 0.9867,
+      "avg_top_score": 0.6875,
+      "avg_latency_ms": 956.7837,
+      "avg_gt_char_f1": 0.2502,
+      "avg_answer_keyword_hit_rate": 0.9933,
+      "avg_source_hit_rate": 0.9933
+    },
+    "formal_eval": {
+      "samples": 300,
+      "answer_rate": 0.9867,
+      "error_rate": 0.0067,
+      "avg_context_count": 0.9867,
+      "avg_top_score": 0.6875,
+      "avg_latency_ms": 956.7837,
+      "avg_gt_char_f1": 0.2502,
+      "avg_answer_keyword_hit_rate": 0.9933,
+      "avg_source_hit_rate": 0.9933
+    },
+    "interaction_card_v2": {
+      "samples": 200,
+      "answer_rate": 0.995,
+      "error_rate": 0.005,
+      "avg_context_count": 0.995,
+      "avg_top_score": 0.8205,
+      "avg_latency_ms": 1117.9224,
+      "avg_gt_char_f1": 0.285,
+      "avg_answer_keyword_hit_rate": 1.0,
+      "avg_source_hit_rate": 1.0
+    },
+    "interaction_identity": {
+      "samples": 100,
+      "answer_rate": 0.99,
+      "error_rate": 0.01,
+      "avg_context_count": 0.99,
+      "avg_top_score": 0.8382,
+      "avg_latency_ms": 1435.3614,
+      "avg_gt_char_f1": 0.321,
+      "avg_answer_keyword_hit_rate": 1.0,
+      "avg_source_hit_rate": 1.0
+    },
+    "interaction_scaffold": {
+      "samples": 100,
+      "answer_rate": 1.0,
+      "error_rate": 0.0,
+      "avg_context_count": 1.0,
+      "avg_top_score": 0.803,
+      "avg_latency_ms": 803.6578,
+      "avg_gt_char_f1": 0.2494,
+      "avg_answer_keyword_hit_rate": 1.0,
+      "avg_source_hit_rate": 1.0
+    },
+    "protein_card_v2": {
+      "samples": 100,
+      "answer_rate": 0.97,
+      "error_rate": 0.01,
+      "avg_context_count": 0.97,
+      "avg_top_score": 0.4146,
+      "avg_latency_ms": 632.8785,
+      "avg_gt_char_f1": 0.1803,
+      "avg_answer_keyword_hit_rate": 0.9798,
+      "avg_source_hit_rate": 0.9798
+    },
+    "protein_identity": {
+      "samples": 50,
+      "answer_rate": 0.98,
+      "error_rate": 0.0,
+      "avg_context_count": 0.98,
+      "avg_top_score": 0.4356,
+      "avg_latency_ms": 675.063,
+      "avg_gt_char_f1": 0.2056,
+      "avg_answer_keyword_hit_rate": 0.98,
+      "avg_source_hit_rate": 0.98
+    },
+    "protein_organism": {
+      "samples": 50,
+      "answer_rate": 0.96,
+      "error_rate": 0.02,
+      "avg_context_count": 0.96,
+      "avg_top_score": 0.3931,
+      "avg_latency_ms": 589.8331,
+      "avg_gt_char_f1": 0.1545,
+      "avg_answer_keyword_hit_rate": 0.9796,
+      "avg_source_hit_rate": 0.9796
+    }
+  }
+}

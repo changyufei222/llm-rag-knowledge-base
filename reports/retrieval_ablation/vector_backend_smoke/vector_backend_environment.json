@@ -1,0 +1,13 @@
+{
+  "eval_pack": "data/eval_packs/semantic_abstract_eval_pack.jsonl",
+  "top_k": 5,
+  "max_rows": 2,
+  "pgvector": {
+    "table": "rag_documents_bge_m3",
+    "embedding_provider": "bge_m3"
+  },
+  "milvus": {
+    "available": false,
+    "reason": "pymilvus_unavailable:ModuleNotFoundError"
+  }
+}

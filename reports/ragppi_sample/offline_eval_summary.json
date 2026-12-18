@@ -1,0 +1,16 @@
+{
+  "samples": 50,
+  "answer_rate": 1.0,
+  "error_rate": 0.0,
+  "dataset_path": "<local_repo_path>\\data\\hf_ragppi_sample\\ragppi_eval.jsonl",
+  "output_dir": "<local_repo_path>\\reports\\ragppi_sample",
+  "routes": {
+    "csv": 50
+  },
+  "avg_context_count": 3.0,
+  "avg_top_score": 0.4173,
+  "avg_latency_ms": 178.1786,
+  "avg_gt_char_f1": 0.4382,
+  "avg_answer_keyword_hit_rate": 0.66,
+  "avg_source_hit_rate": 0.7
+}

@@ -1,0 +1,65 @@
+name: FBBP RAG Release Gate
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "README.md"
+      - "docs/**"
+      - "scripts/**"
+      - "src/**"
+      - "tests/**"
+      - "configs/**"
+      - "docker-compose.yml"
+      - "pyproject.toml"
+  pull_request:
+    paths:
+      - "README.md"
+      - "docs/**"
+      - "scripts/**"
+      - "src/**"
+      - "tests/**"
+      - "configs/**"
+      - "docker-compose.yml"
+      - "pyproject.toml"
+
+jobs:
+  release-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Start Postgres
+        run: docker compose up -d
+      - name: Install package
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e .
+      - name: Build formal eval pack
+        run: python scripts/build_formal_eval_pack.py
+      - name: Ingest checked-in samples
+        run: |
+          python -m ragkb.cli ingest --input ./data/hf_ragppi_sample/ragppi_ingest.csv
+          python -m ragkb.cli ingest --input ./data/sample/fbtp_methodology_sample.docx
+      - name: Run smoke regression eval
+        run: |
+          python scripts/run_default_eval.py
+          python scripts/build_eval_slice_summary.py
+      - name: Run formal eval pack
+        run: |
+          set PGHOST=127.0.0.1
+          set RERANKER_ENABLED=0
+          set ANSWER_MODE=extractive
+          powershell -ExecutionPolicy Bypass -File scripts\run_formal_eval.ps1
+          python scripts/build_formal_eval_slice_summary.py
+      - name: Run extended eval pack
+        run: |
+          set PGHOST=127.0.0.1
+          set RERANKER_ENABLED=0
+          set ANSWER_MODE=extractive
+          powershell -ExecutionPolicy Bypass -File scripts\run_extended_eval.ps1
+          python scripts/build_extended_eval_slice_summary.py
+      - name: Final release check
+        run: python scripts/final_release_check.py

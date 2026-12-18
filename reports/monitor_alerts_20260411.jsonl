@@ -1,0 +1,5 @@
+{"alert_type": "latency", "severity": "medium", "total_latency_ms": 88093.85, "threshold_ms": 8000.0, "route": "interaction-centered", "engine": "langgraph", "timestamp": 1775886054}
+{"alert_type": "latency", "severity": "medium", "total_latency_ms": 88093.85, "threshold_ms": 8000.0, "route": "interaction-centered", "engine": "langgraph", "timestamp": 1775886054}
+{"alert_type": "latency", "severity": "medium", "total_latency_ms": 9006.66, "threshold_ms": 8000.0, "route": "doc", "engine": "langgraph", "timestamp": 1775886063}
+{"alert_type": "latency", "severity": "medium", "total_latency_ms": 144918.44, "threshold_ms": 8000.0, "route": "interaction-centered", "engine": "direct", "timestamp": 1775886193}
+{"alert_type": "latency", "severity": "medium", "total_latency_ms": 144918.36, "threshold_ms": 8000.0, "route": "interaction-centered", "engine": "direct", "timestamp": 1775886193}

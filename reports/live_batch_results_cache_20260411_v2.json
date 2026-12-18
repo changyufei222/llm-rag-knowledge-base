@@ -1,0 +1,801 @@
+{
+  "count": 2,
+  "completed": 2,
+  "error_count": 0,
+  "max_concurrency": 1,
+  "results": [
+    {
+      "index": 0,
+      "ok": true,
+      "elapsed_ms": 152137.62,
+      "queue_wait_ms": 0.01,
+      "request": {
+        "query": "What is reported about the interaction between KLK7 and CDSN?",
+        "engine": "direct",
+        "answer_mode": "openai",
+        "record_type": "csv",
+        "include_reasoning_steps": true,
+        "enable_prompt_compression": true,
+        "enable_online_quality_monitoring": true
+      },
+      "response": {
+        "query": "What is reported about the interaction between KLK7 and CDSN?",
+        "record_type": "csv",
+        "route": "interaction-centered",
+        "filters": [],
+        "top_k": 5,
+        "engine": "direct",
+        "answer_mode": "openai",
+        "answer": "The interaction between KLK7 (SCCE) and CDSN results in the direct cleavage of CDSN, which contributes to the degradation of corneodesmosomal proteins required for skin desquamation [1]. Furthermore, KLK5 (SCTE) can activate KLK7, thereby enhancing its proteolytic activity [1]. This indicates a tightly regulated balance between proteases and inhibitors in skin desquamation [1].",
+        "result_count": 5,
+        "results": [
+          {
+            "source": "ragppi_ingest.csv",
+            "chunk_id": "row_0",
+            "score": 0.35,
+            "excerpt": "File_Name: RAGPPI_Set_1\nScaffold_Category: Gold-standard\nProteins_canonical_name: KLK7\nProteins_description: Corneodesmosin (CDSN), desmoglein 1 (DSG1), and desmocollin 1 (DSC1) are adhesive proteins of the extracellular part of the corneodesmosomes, the junctional structures that mediate corneocyte cohesion. The degradation of these proteins at the epidermis surface is necessary for desquamation.",
+            "metadata": {
+              "record_type": "csv",
+              "table_name": "ragppi_ingest",
+              "Scaffold_Category": "Gold-standard",
+              "Targets_gene_name": "CDSN",
+              "Targets_species_name": "protein interaction",
+              "Sources_title": "RAGPPI interaction abstract: KLK7>CDSN",
+              "Sources_identifier": "Set_1",
+              "File_Name": "RAGPPI_Set_1"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-00917",
+            "score": 0.25629102661716807,
+            "excerpt": "Interaction Centered Card: INT-00917\nIdentity\n- Interaction ID: INT-00917\n- Domain Id: TBP-02262\n- Source Id: SRC-00543\nProtein Context\n- Canonical Name: oMCoTI-II\n- Organism: Momordica cochinchinensis\n- Description: Cystine-knot peptides targeting cancer-relevant human cytotoxic T lymphocyte-associated antigen 4 (CTLA-4)\nDomain Context\n- Source Id: SRC-00543\n- Domain Name: MC-CT-100\n- Sequence: S",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2.remaining",
+              "protein_id": "PROT-02262",
+              "interaction_id": "INT-00917"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-01317",
+            "score": 0.26231733191299506,
+            "excerpt": "Interaction Centered Card: INT-01317\nIdentity\n- Interaction ID: INT-01317\n- Domain Id: TBP-00700\nProtein Context\n- Canonical Name: Cyclotide Mela-7\nDomain Context\n- Domain Name: Cyclotide Mela-7\n- Sequence: GLPTCGETCFKGKCYTPGCSCSYPICKKN\n- Is Engineered: No\n- Scaffold Type: cyclotide\n- Development Stage: Unknown\nAffinity Summary\n- INT-01317: n/a  (unknown)\nEvidence Trace\n- Tables: interactions, dom",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2.remaining",
+              "protein_id": "PROT-00700",
+              "interaction_id": "INT-01317"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-01822",
+            "score": 0.25638001523137416,
+            "excerpt": "Interaction Centered Card: INT-01822\nIdentity\n- Interaction ID: INT-01822\n- Domain Id: TBP-02297\nProtein Context\n- Canonical Name: Cycloviolacin O7\nDomain Context\n- Domain Name: Cycloviolacin O7\n- Sequence: SIPCGESCVWIPCTITALAGCKCKSKVCYN\n- Is Engineered: No\n- Scaffold Type: cyclotide\n- Development Stage: Unknown\nAffinity Summary\n- INT-01822: n/a  (unknown)\nEvidence Trace\n- Tables: interactions, do",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2.remaining",
+              "protein_id": "PROT-02297",
+              "interaction_id": "INT-01822"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-00266",
+            "score": 0.25892381210497445,
+            "excerpt": "Interaction Centered Card: INT-00266\nIdentity\n- Interaction ID: INT-00266\n- Domain Id: TBP-00960\n- Source Id: SRC-00169\n- Is Inhibitory: Yes\nProtein Context\n- Canonical Name: 10Fn3\n- Organism: Homo sapiens\n- Description: Discovery and Characterization of a Novel CD4-Binding Adnectin with Potent Anti-HIV Activity\nDomain Context\n- Source Id: SRC-00169\n- Domain Name: 2886_C08\n- Sequence: SDVPRDLEVVAA",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2",
+              "protein_id": "PROT-00960",
+              "interaction_id": "INT-00266"
+            }
+          }
+        ],
+        "diagnostics": {
+          "engine": "direct",
+          "providers": {
+            "embedding_provider": "bge_m3",
+            "reranker_provider": "flagembedding",
+            "llm_provider": "openai",
+            "answer_mode": "openai"
+          },
+          "stage_timings_ms": {
+            "cache_lookup": 0.04,
+            "planner": 113991.99,
+            "retrieval": 27020.48,
+            "answer": 10662.2,
+            "quality_checks": 0.13
+          },
+          "degradations": [],
+          "failures": [],
+          "cache": {
+            "query": "miss",
+            "rerank": "cold",
+            "prompt": "cold"
+          },
+          "route_info": {
+            "route": "interaction-centered",
+            "query_center": "interaction",
+            "record_type": "jsonl"
+          },
+          "result_count": 5,
+          "quality_passed": true,
+          "compression": {
+            "used": true,
+            "status": "used",
+            "pre_tokens": 194,
+            "post_tokens": 157,
+            "preserved_tokens": [],
+            "contexts_kept": 2,
+            "threshold_tokens": 120
+          },
+          "monitoring": {
+            "event_emitted": true,
+            "alert_count": 1,
+            "alerts_emitted": true,
+            "total_latency_ms": 151674.84,
+            "alert_types": [
+              "latency"
+            ]
+          }
+        },
+        "reasoning_steps": [
+          {
+            "step_type": "planner",
+            "status": "ok",
+            "summary": "Selected route interaction-centered for the incoming query.",
+            "data": {
+              "route": "interaction-centered",
+              "query_center": "interaction",
+              "record_type": "jsonl"
+            }
+          },
+          {
+            "step_type": "anchor_resolution",
+            "status": "ok",
+            "summary": "Resolved anchor identifiers for the unknown query.",
+            "data": {
+              "query_center": null,
+              "interaction_id": null,
+              "protein_id": null,
+              "protein_display_name": null
+            }
+          },
+          {
+            "step_type": "worker_evidence_fetch",
+            "status": "ok",
+            "summary": "Fetched 5 contexts and 0 related tables.",
+            "data": {
+              "context_count": 5,
+              "table_names": []
+            }
+          },
+          {
+            "step_type": "solver_synthesis",
+            "status": "ok",
+            "summary": "Generated the final structured answer from the assembled evidence bundle.",
+            "data": {
+              "answer_mode": "openai",
+              "answer_preview": "The interaction between KLK7 (SCCE) and CDSN results in the direct cleavage of CDSN, which contributes to the degradatio"
+            }
+          },
+          {
+            "step_type": "prompt_compression",
+            "status": "ok",
+            "summary": "Compressed the assembled solver prompt while preserving critical evidence tokens.",
+            "data": {
+              "used": true,
+              "status": "used",
+              "pre_tokens": 194,
+              "post_tokens": 157,
+              "preserved_tokens": [],
+              "contexts_kept": 2,
+              "threshold_tokens": 120
+            }
+          },
+          {
+            "step_type": "quality_checks",
+            "status": "ok",
+            "summary": "Recorded the local answer-quality checks for this response.",
+            "data": {
+              "passed": true,
+              "failed_checks": [],
+              "checks": [
+                {
+                  "name": "human_readable_entity_name",
+                  "passed": true,
+                  "details": {
+                    "protein_id": "",
+                    "protein_display_name": ""
+                  }
+                },
+                {
+                  "name": "reasoning_trace_complete",
+                  "passed": true,
+                  "details": {
+                    "required_step_types": [
+                      "anchor_resolution",
+                      "planner",
+                      "quality_checks",
+                      "solver_synthesis",
+                      "worker_evidence_fetch"
+                    ],
+                    "observed_step_types": [
+                      "anchor_resolution",
+                      "planner",
+                      "prompt_compression",
+                      "quality_checks",
+                      "solver_synthesis",
+                      "worker_evidence_fetch"
+                    ]
+                  }
+                },
+                {
+                  "name": "answer_evidence_alignment",
+                  "passed": true,
+                  "details": {
+                    "expected_tokens": [
+                      "interaction",
+                      "between",
+                      "KLK7",
+                      "SCCE",
+                      "CDSN",
+                      "leads"
+                    ]
+                  }
+                },
+                {
+                  "name": "compression_preservation",
+                  "passed": true,
+                  "details": {
+                    "status": "used"
+                  }
+                },
+                {
+                  "name": "document_constraint_alignment",
+                  "passed": true,
+                  "details": {
+                    "required_terms": []
+                  }
+                },
+                {
+                  "name": "citation_field_correctness",
+                  "passed": true,
+                  "details": {
+                    "required": false,
+                    "required_terms": []
+                  }
+                },
+                {
+                  "name": "cross_table_join_consistency",
+                  "passed": true,
+                  "details": {
+                    "mismatch_count": 0,
+                    "mismatches": []
+                  }
+                },
+                {
+                  "name": "multi_hop_anchor_alignment",
+                  "passed": true,
+                  "details": {
+                    "required_tokens": []
+                  }
+                },
+                {
+                  "name": "conflicting_evidence_handling",
+                  "passed": true,
+                  "details": {
+                    "conflict_count": 0,
+                    "conflicts": []
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "quality_checks": {
+          "passed": true,
+          "failed_checks": [],
+          "checks": [
+            {
+              "name": "human_readable_entity_name",
+              "passed": true,
+              "details": {
+                "protein_id": "",
+                "protein_display_name": ""
+              }
+            },
+            {
+              "name": "reasoning_trace_complete",
+              "passed": true,
+              "details": {
+                "required_step_types": [
+                  "anchor_resolution",
+                  "planner",
+                  "quality_checks",
+                  "solver_synthesis",
+                  "worker_evidence_fetch"
+                ],
+                "observed_step_types": [
+                  "anchor_resolution",
+                  "planner",
+                  "prompt_compression",
+                  "quality_checks",
+                  "solver_synthesis",
+                  "worker_evidence_fetch"
+                ]
+              }
+            },
+            {
+              "name": "answer_evidence_alignment",
+              "passed": true,
+              "details": {
+                "expected_tokens": [
+                  "interaction",
+                  "between",
+                  "KLK7",
+                  "SCCE",
+                  "CDSN",
+                  "leads"
+                ]
+              }
+            },
+            {
+              "name": "compression_preservation",
+              "passed": true,
+              "details": {
+                "status": "used"
+              }
+            },
+            {
+              "name": "document_constraint_alignment",
+              "passed": true,
+              "details": {
+                "required_terms": []
+              }
+            },
+            {
+              "name": "citation_field_correctness",
+              "passed": true,
+              "details": {
+                "required": false,
+                "required_terms": []
+              }
+            },
+            {
+              "name": "cross_table_join_consistency",
+              "passed": true,
+              "details": {
+                "mismatch_count": 0,
+                "mismatches": []
+              }
+            },
+            {
+              "name": "multi_hop_anchor_alignment",
+              "passed": true,
+              "details": {
+                "required_tokens": []
+              }
+            },
+            {
+              "name": "conflicting_evidence_handling",
+              "passed": true,
+              "details": {
+                "conflict_count": 0,
+                "conflicts": []
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "index": 1,
+      "ok": true,
+      "elapsed_ms": 23.59,
+      "queue_wait_ms": 152136.65,
+      "request": {
+        "query": "What is reported about the interaction between KLK7 and CDSN?",
+        "engine": "direct",
+        "answer_mode": "openai",
+        "record_type": "csv",
+        "include_reasoning_steps": true,
+        "enable_prompt_compression": true,
+        "enable_online_quality_monitoring": true
+      },
+      "response": {
+        "query": "What is reported about the interaction between KLK7 and CDSN?",
+        "record_type": "csv",
+        "route": "interaction-centered",
+        "filters": [],
+        "top_k": 5,
+        "engine": "direct",
+        "answer_mode": "openai",
+        "answer": "The interaction between KLK7 (SCCE) and CDSN results in the direct cleavage of CDSN, which contributes to the degradation of corneodesmosomal proteins required for skin desquamation [1]. Furthermore, KLK5 (SCTE) can activate KLK7, thereby enhancing its proteolytic activity [1]. This indicates a tightly regulated balance between proteases and inhibitors in skin desquamation [1].",
+        "result_count": 5,
+        "results": [
+          {
+            "source": "ragppi_ingest.csv",
+            "chunk_id": "row_0",
+            "score": 0.35,
+            "excerpt": "File_Name: RAGPPI_Set_1\nScaffold_Category: Gold-standard\nProteins_canonical_name: KLK7\nProteins_description: Corneodesmosin (CDSN), desmoglein 1 (DSG1), and desmocollin 1 (DSC1) are adhesive proteins of the extracellular part of the corneodesmosomes, the junctional structures that mediate corneocyte cohesion. The degradation of these proteins at the epidermis surface is necessary for desquamation.",
+            "metadata": {
+              "record_type": "csv",
+              "table_name": "ragppi_ingest",
+              "Scaffold_Category": "Gold-standard",
+              "Targets_gene_name": "CDSN",
+              "Targets_species_name": "protein interaction",
+              "Sources_title": "RAGPPI interaction abstract: KLK7>CDSN",
+              "Sources_identifier": "Set_1",
+              "File_Name": "RAGPPI_Set_1"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-00917",
+            "score": 0.25629102661716807,
+            "excerpt": "Interaction Centered Card: INT-00917\nIdentity\n- Interaction ID: INT-00917\n- Domain Id: TBP-02262\n- Source Id: SRC-00543\nProtein Context\n- Canonical Name: oMCoTI-II\n- Organism: Momordica cochinchinensis\n- Description: Cystine-knot peptides targeting cancer-relevant human cytotoxic T lymphocyte-associated antigen 4 (CTLA-4)\nDomain Context\n- Source Id: SRC-00543\n- Domain Name: MC-CT-100\n- Sequence: S",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2.remaining",
+              "protein_id": "PROT-02262",
+              "interaction_id": "INT-00917"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-01317",
+            "score": 0.26231733191299506,
+            "excerpt": "Interaction Centered Card: INT-01317\nIdentity\n- Interaction ID: INT-01317\n- Domain Id: TBP-00700\nProtein Context\n- Canonical Name: Cyclotide Mela-7\nDomain Context\n- Domain Name: Cyclotide Mela-7\n- Sequence: GLPTCGETCFKGKCYTPGCSCSYPICKKN\n- Is Engineered: No\n- Scaffold Type: cyclotide\n- Development Stage: Unknown\nAffinity Summary\n- INT-01317: n/a  (unknown)\nEvidence Trace\n- Tables: interactions, dom",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2.remaining",
+              "protein_id": "PROT-00700",
+              "interaction_id": "INT-01317"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-01822",
+            "score": 0.25638001523137416,
+            "excerpt": "Interaction Centered Card: INT-01822\nIdentity\n- Interaction ID: INT-01822\n- Domain Id: TBP-02297\nProtein Context\n- Canonical Name: Cycloviolacin O7\nDomain Context\n- Domain Name: Cycloviolacin O7\n- Sequence: SIPCGESCVWIPCTITALAGCKCKSKVCYN\n- Is Engineered: No\n- Scaffold Type: cyclotide\n- Development Stage: Unknown\nAffinity Summary\n- INT-01822: n/a  (unknown)\nEvidence Trace\n- Tables: interactions, do",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2.remaining",
+              "protein_id": "PROT-02297",
+              "interaction_id": "INT-01822"
+            }
+          },
+          {
+            "source": "interaction_cards_v2.jsonl",
+            "chunk_id": "interaction-v2:INT-00266",
+            "score": 0.25892381210497445,
+            "excerpt": "Interaction Centered Card: INT-00266\nIdentity\n- Interaction ID: INT-00266\n- Domain Id: TBP-00960\n- Source Id: SRC-00169\n- Is Inhibitory: Yes\nProtein Context\n- Canonical Name: 10Fn3\n- Organism: Homo sapiens\n- Description: Discovery and Characterization of a Novel CD4-Binding Adnectin with Potent Anti-HIV Activity\nDomain Context\n- Source Id: SRC-00169\n- Domain Name: 2886_C08\n- Sequence: SDVPRDLEVVAA",
+            "metadata": {
+              "record_type": "jsonl",
+              "card_type": "interaction_card_v2",
+              "query_center": "interaction",
+              "table_name": "interaction_cards_v2",
+              "protein_id": "PROT-00960",
+              "interaction_id": "INT-00266"
+            }
+          }
+        ],
+        "diagnostics": {
+          "engine": "direct",
+          "providers": {
+            "embedding_provider": "bge_m3",
+            "reranker_provider": "flagembedding",
+            "llm_provider": "openai",
+            "answer_mode": "openai"
+          },
+          "stage_timings_ms": {
+            "cache_lookup": 0.0,
+            "planner": 113991.99,
+            "retrieval": 27020.48,
+            "answer": 10662.2,
+            "quality_checks": 0.13
+          },
+          "degradations": [],
+          "failures": [],
+          "cache": {
+            "query": "hit",
+            "rerank": "cold",
+            "prompt": "cold"
+          },
+          "route_info": {
+            "route": "interaction-centered",
+            "query_center": "interaction",
+            "record_type": "jsonl"
+          },
+          "result_count": 5,
+          "quality_passed": true,
+          "compression": {
+            "used": true,
+            "status": "used",
+            "pre_tokens": 194,
+            "post_tokens": 157,
+            "preserved_tokens": [],
+            "contexts_kept": 2,
+            "threshold_tokens": 120
+          },
+          "served_from_cache": true,
+          "monitoring": {
+            "event_emitted": true,
+            "alert_count": 1,
+            "alerts_emitted": true,
+            "total_latency_ms": 151674.8,
+            "alert_types": [
+              "latency"
+            ]
+          }
+        },
+        "reasoning_steps": [
+          {
+            "step_type": "planner",
+            "status": "ok",
+            "summary": "Selected route interaction-centered for the incoming query.",
+            "data": {
+              "route": "interaction-centered",
+              "query_center": "interaction",
+              "record_type": "jsonl"
+            }
+          },
+          {
+            "step_type": "anchor_resolution",
+            "status": "ok",
+            "summary": "Resolved anchor identifiers for the unknown query.",
+            "data": {
+              "query_center": null,
+              "interaction_id": null,
+              "protein_id": null,
+              "protein_display_name": null
+            }
+          },
+          {
+            "step_type": "worker_evidence_fetch",
+            "status": "ok",
+            "summary": "Fetched 5 contexts and 0 related tables.",
+            "data": {
+              "context_count": 5,
+              "table_names": []
+            }
+          },
+          {
+            "step_type": "solver_synthesis",
+            "status": "ok",
+            "summary": "Generated the final structured answer from the assembled evidence bundle.",
+            "data": {
+              "answer_mode": "openai",
+              "answer_preview": "The interaction between KLK7 (SCCE) and CDSN results in the direct cleavage of CDSN, which contributes to the degradatio"
+            }
+          },
+          {
+            "step_type": "prompt_compression",
+            "status": "ok",
+            "summary": "Compressed the assembled solver prompt while preserving critical evidence tokens.",
+            "data": {
+              "used": true,
+              "status": "used",
+              "pre_tokens": 194,
+              "post_tokens": 157,
+              "preserved_tokens": [],
+              "contexts_kept": 2,
+              "threshold_tokens": 120
+            }
+          },
+          {
+            "step_type": "quality_checks",
+            "status": "ok",
+            "summary": "Recorded the local answer-quality checks for this response.",
+            "data": {
+              "passed": true,
+              "failed_checks": [],
+              "checks": [
+                {
+                  "name": "human_readable_entity_name",
+                  "passed": true,
+                  "details": {
+                    "protein_id": "",
+                    "protein_display_name": ""
+                  }
+                },
+                {
+                  "name": "reasoning_trace_complete",
+                  "passed": true,
+                  "details": {
+                    "required_step_types": [
+                      "anchor_resolution",
+                      "planner",
+                      "quality_checks",
+                      "solver_synthesis",
+                      "worker_evidence_fetch"
+                    ],
+                    "observed_step_types": [
+                      "anchor_resolution",
+                      "planner",
+                      "prompt_compression",
+                      "quality_checks",
+                      "solver_synthesis",
+                      "worker_evidence_fetch"
+                    ]
+                  }
+                },
+                {
+                  "name": "answer_evidence_alignment",
+                  "passed": true,
+                  "details": {
+                    "expected_tokens": [
+                      "interaction",
+                      "between",
+                      "KLK7",
+                      "SCCE",
+                      "CDSN",
+                      "leads"
+                    ]
+                  }
+                },
+                {
+                  "name": "compression_preservation",
+                  "passed": true,
+                  "details": {
+                    "status": "used"
+                  }
+                },
+                {
+                  "name": "document_constraint_alignment",
+                  "passed": true,
+                  "details": {
+                    "required_terms": []
+                  }
+                },
+                {
+                  "name": "citation_field_correctness",
+                  "passed": true,
+                  "details": {
+                    "required": false,
+                    "required_terms": []
+                  }
+                },
+                {
+                  "name": "cross_table_join_consistency",
+                  "passed": true,
+                  "details": {
+                    "mismatch_count": 0,
+                    "mismatches": []
+                  }
+                },
+                {
+                  "name": "multi_hop_anchor_alignment",
+                  "passed": true,
+                  "details": {
+                    "required_tokens": []
+                  }
+                },
+                {
+                  "name": "conflicting_evidence_handling",
+                  "passed": true,
+                  "details": {
+                    "conflict_count": 0,
+                    "conflicts": []
+                  }
+                }
+              ]
+            }
+          }
+        ],
+        "quality_checks": {
+          "passed": true,
+          "failed_checks": [],
+          "checks": [
+            {
+              "name": "human_readable_entity_name",
+              "passed": true,
+              "details": {
+                "protein_id": "",
+                "protein_display_name": ""
+              }
+            },
+            {
+              "name": "reasoning_trace_complete",
+              "passed": true,
+              "details": {
+                "required_step_types": [
+                  "anchor_resolution",
+                  "planner",
+                  "quality_checks",
+                  "solver_synthesis",
+                  "worker_evidence_fetch"
+                ],
+                "observed_step_types": [
+                  "anchor_resolution",
+                  "planner",
+                  "prompt_compression",
+                  "quality_checks",
+                  "solver_synthesis",
+                  "worker_evidence_fetch"
+                ]
+              }
+            },
+            {
+              "name": "answer_evidence_alignment",
+              "passed": true,
+              "details": {
+                "expected_tokens": [
+                  "interaction",
+                  "between",
+                  "KLK7",
+                  "SCCE",
+                  "CDSN",
+                  "leads"
+                ]
+              }
+            },
+            {
+              "name": "compression_preservation",
+              "passed": true,
+              "details": {
+                "status": "used"
+              }
+            },
+            {
+              "name": "document_constraint_alignment",
+              "passed": true,
+              "details": {
+                "required_terms": []
+              }
+            },
+            {
+              "name": "citation_field_correctness",
+              "passed": true,
+              "details": {
+                "required": false,
+                "required_terms": []
+              }
+            },
+            {
+              "name": "cross_table_join_consistency",
+              "passed": true,
+              "details": {
+                "mismatch_count": 0,
+                "mismatches": []
+              }
+            },
+            {
+              "name": "multi_hop_anchor_alignment",
+              "passed": true,
+              "details": {
+                "required_tokens": []
+              }
+            },
+            {
+              "name": "conflicting_evidence_handling",
+              "passed": true,
+              "details": {
+                "conflict_count": 0,
+                "conflicts": []
+              }
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

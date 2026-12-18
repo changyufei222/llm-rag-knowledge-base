@@ -1,0 +1,24 @@
+[
+  {
+    "query": "What is reported about the interaction between KLK7 and CDSN?",
+    "engine": "langgraph",
+    "include_reasoning_steps": true,
+    "enable_prompt_compression": true,
+    "enable_online_quality_monitoring": true
+  },
+  {
+    "query": "What is reported about the interaction between KLK7 and CDSN?",
+    "engine": "langgraph",
+    "include_reasoning_steps": true,
+    "enable_prompt_compression": true,
+    "enable_online_quality_monitoring": true
+  },
+  {
+    "query": "Why was the FBTP sample workflow created?",
+    "record_type": "docx",
+    "engine": "langgraph",
+    "include_reasoning_steps": true,
+    "enable_prompt_compression": true,
+    "enable_online_quality_monitoring": true
+  }
+]

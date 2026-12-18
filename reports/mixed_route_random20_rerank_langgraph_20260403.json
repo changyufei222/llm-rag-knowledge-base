@@ -1,0 +1,423 @@
+{
+  "summary": {
+    "seed": 20260403,
+    "samples": 20,
+    "completed": 20,
+    "errors": 0,
+    "quality_passed_count": 20,
+    "answer_keyword_hit_rate_avg": 0.5167,
+    "source_hit_rate_avg": 1.0,
+    "avg_elapsed_s": 18.6235,
+    "compression_used_count": 10,
+    "route_counts": {
+      "interaction-centered": 10,
+      "doc": 10
+    },
+    "record_type_counts": {
+      "csv": 10,
+      "docx": 10
+    }
+  },
+  "results": [
+    {
+      "sample_ordinal": 1,
+      "row_id": 4,
+      "question": "What is reported about the interaction between Blos1 and Rab11? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 129.88,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl"
+      ],
+      "answer_preview": "根据提供的证据，关于Blos1与Rab11相互作用的报告及其生物学意义总结如下：\n\n*   **相互作用**：证据确认了Blos1与Rab11之间存在相互作用[1]。\n*   **生物学意义**：Blos1是BLOC-1复合物的一个亚基，该复合物参与溶酶体相关细胞器的生物发生[1]。在**果蝇（Drosophila melanogaster）** 中，这种相互作用对于**色素颗粒（一种溶酶体相关细胞器）的生物发生至关重要**，具体表现为影响正常的眼睛色素沉着和谷氨酸能神经传递",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 2,
+      "row_id": 21,
+      "question": "Which signal in the sample workflow captures alternative backbone conformations?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 9.84,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "在FBTP样本工作流中，捕捉替代主链构象的信号是**构象差异（conformer differences）**[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.373 |  |  |  |  |  |  |",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 3,
+      "row_id": 14,
+      "question": "What does the FBTP sample workflow unify into one retrieval layer?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.1,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "FBTP样本工作流程将结构化的结合剂卡片、方法学注释和引证证据统一到一个检索层中，用于问题回答和评估[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.806 |  |  |  |  |  |  |",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 4,
+      "row_id": 20,
+      "question": "Which signal in the sample workflow captures thermal-motion-like flexibility changes?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.29,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "在FBTP样本工作流程中，捕捉类似热运动的灵活性变化的信号是**B因子偏移**[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.360 |  |  |  |  |  |  |",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 5,
+      "row_id": 2,
+      "question": "What is reported about the interaction between MED15 and sbp-1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 19.09,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "根据提供的证据，MED15与sbp-1（一种固醇调节元件结合蛋白，SREBP）之间存在相互作用[1]。该相互作用对于激活脂质稳态相关的靶基因至关重要，并特别调节硬脂酸去饱和为油酸的基因表达。在秀丽隐杆线虫中，破坏这种相互作用会导致肠道脂肪储存受损、不育、体型减小和运动迟缓，这些表型可通过饮食中添加油酸得到显著挽救。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifi",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 6,
+      "row_id": 23,
+      "question": "What citation tracing fields does each FBTP sample answer return?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.3333,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 4.2,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "每个FBTP样本答案返回的引文追溯字段遵循固定模式：来源标题、来源标识符和发布日期[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.776 |  |  |  |  |  |  |",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 7,
+      "row_id": 1,
+      "question": "What is reported about the interaction between KLK7 and CDSN? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 17.5,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "根据现有证据，KLK7与CDSN的相互作用导致CDSN被直接切割，这有助于角质桥粒蛋白的降解，而该过程是皮肤脱屑所必需的[1]。此外，KLK5可以激活KLK7，增强其蛋白水解活性[1]。这表明在皮肤脱屑过程中，蛋白酶与其抑制剂之间存在一个受到精确调控的平衡[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|-",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 8,
+      "row_id": 24,
+      "question": "Which citation field identifies the source itself in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 4.27,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "根据上下文，FBTP样本工作流中用于标识来源本身的引用字段是**source identifier**（来源标识符）[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.785 |  |  |  |  |  |  |",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 9,
+      "row_id": 15,
+      "question": "What is the retrieval layer used for in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 5.24,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "在FBTP样本工作流程中，检索层用于将结构化的结合剂卡片、方法学注释和引用证据统一起来，以支持问答和评估[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.802 |  |  |  |  |  |  |",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 10,
+      "row_id": 3,
+      "question": "What is reported about the interaction between CET1 and CEG1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 20.43,
+      "sources": [
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "根据提供的证据，CET1与CEG1的相互作用构成了酵母mRNA加帽酶的功能复合体。CET1编码该酶的β亚基，具有RNA 5'-三磷酸酶活性，而CEG1编码α亚基（mRNA鸟苷酰转移酶），两者共同完成mRNA的加帽过程，这对酵母细胞的生长至关重要[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 11,
+      "row_id": 19,
+      "question": "How does the FBTP sample workflow describe backbone flexibility?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.38,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "根据上下文，FBTP样本工作流程通过三个信号来描述主链的灵活性：B因子偏移、构象异构体差异以及结合界面周围的局部环位移[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.794 |  |  |  |  |  |  |",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 12,
+      "row_id": 12,
+      "question": "What is reported about the interaction between SPC110 and CMD1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 25.5,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "根据提供的证据，关于 SPC110 与 CMD1（钙调蛋白）的相互作用，报告指出：SPC110 基因的突变会破坏其与钙调蛋白（CaM）的结合，导致酵母纺锤体极体（SPB）功能缺陷[1]。其生物学意义在于，这种相互作用的破坏会引起异常的细胞分裂中期或纺锤体断裂（其中一个 SPB 与核 DNA 分离），最终导致细胞无法正确分离 DNA，丧失活力并致死[1]。\n\n**注意**：提供的证据摘要[2]涉及的是另一种蛋白质“Cyclotide Mela-1”，与 SPC110-CMD1 ",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 13,
+      "row_id": 11,
+      "question": "What is reported about the interaction between ytr and Tsp68C? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 26.55,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "根据提供的证据，关于 ytr 与 Tsp68C 相互作用的报告如下：\n\n*   **相互作用**：证据[1]明确指出，ytr 与 Tsp68C 之间存在相互作用，该信息来源于金标准数据集（Gold-standard Proteins），ytr 被描述为一种进化上保守的跨膜蛋白四跨膜蛋白（Tetraspanin）[1]。\n*   **生物学意义**：提供的证据摘要中未包含关于该相互作用具体生物学功能或意义的描述。证据[2]涉及的是抗SARS-CoV-2纳米抗体，与ytr和Tsp",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 14,
+      "row_id": 13,
+      "question": "Why was the FBTP sample workflow created?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.79,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "根据提供的上下文，FBTP样本工作流程的创建目的是为了将结构化的结合物卡片、方法学注释和引证证据统一到一个检索层中，以用于问答和评估[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.806 |  |  |  |  |  |  |",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 15,
+      "row_id": 25,
+      "question": "Which citation field records the publication timing in the FBTP sample workflow?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.98,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "根据提供的上下文，FBTP样本工作流中记录发表时间的引用字段是“publication date”（发表日期）[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.780 |  |  |  |  |  |  |",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 16,
+      "row_id": 7,
+      "question": "What is reported about the interaction between tan and Asx? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 24.81,
+      "sources": [
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "根据提供的证据，关于 tan 与 Asx 的相互作用，报告如下：\n\n在果蝇中，tan（一种 trithorax 和 Polycomb 群蛋白）与 Asx 发生相互作用 [1]。这种相互作用发生在唾液腺多线染色体的众多常染色质位点，但不影响 ANT 和 BX 复合体的同源异型基因。其生物学意义在于，tan 可能作为 Asx 的组织特异性辅助因子，调控感觉器官的发育，其活性可能受亚细胞运输调节 [1]。\n\n回答基于证据 [1]。证据 [2] 涉及不同的蛋白质（tsp-15 和 b",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 17,
+      "row_id": 10,
+      "question": "What is reported about the interaction between MSS116 and RPO41? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 21.72,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "根据提供的证据，关于MSS116与RPO41相互作用的报告如下：酵母DEAD盒蛋白MSS116与线粒体RNA聚合酶RPO41结合，将其稳定在后移位状态并增强其持续合成能力[1]。这种相互作用降低了聚合酶从暂停状态逃逸所需的核苷酸底物浓度，从而提高了线粒体转录的效率[1]。RPO41或MSS116的过表达均能增加细胞在胁迫条件下的存活率，表明其在增强细胞存活方面具有潜在的治疗作用[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | T",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 18,
+      "row_id": 8,
+      "question": "What is reported about the interaction between ABCC8 and KCNJ11? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 21.32,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "根据提供的证据，ABCC8（SUR）与KCNJ11（KIR6.2）的相互作用对于功能性KATP通道的形成和调控至关重要。具体来说，SUR的N末端五个跨膜螺旋束与KIR6.2特异性结合[1]。这种结合增强了KIR6.2的表面表达，并使原本近乎沉默的孔道变得像天然KATP通道一样活跃[1]。此外，这种相互作用还调控KIR孔道的门控，其细胞质残基通过平衡激活作用，建立了完整孔道平均开放时间与爆发时间之间的关系[1]。因此，ABCC8与KCNJ11的相互作用是KATP通道正常功能的核",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 19,
+      "row_id": 22,
+      "question": "Which signal in the sample workflow focuses on movement around the binding interface?",
+      "record_type": "docx",
+      "route": "doc",
+      "result_count": 1,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "compression_used": false,
+      "elapsed_s": 3.19,
+      "sources": [
+        "fbtp_methodology_sample.docx"
+      ],
+      "answer_preview": "在FBTP样本工作流中，围绕结合界面的移动由“局部环位移”（local loop displacement around the binding interface）这一信号来聚焦描述[1]。\n\nEvidence (Top-K):\n| # | Score | Scaffold | Target | Organism | Source | Identifier | Date |\n|---|---|---|---|---|---|---|---|\n| 1 | 0.379 |  |",
+      "error": ""
+    },
+    {
+      "sample_ordinal": 20,
+      "row_id": 9,
+      "question": "What is reported about the interaction between wip-1 and wsp-1? Summarize the biological significance concisely.",
+      "record_type": "csv",
+      "route": "interaction-centered",
+      "result_count": 5,
+      "quality_passed": true,
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 1.0,
+      "compression_used": true,
+      "elapsed_s": 21.39,
+      "sources": [
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv",
+        "interaction_cards_v2.jsonl",
+        "ragppi_ingest.csv"
+      ],
+      "answer_preview": "根据提供的证据，关于 wip-1 与 wsp-1 相互作用的报告如下：\n\n证据[1] 明确指出，在 RAGPPI 相互作用摘要中，存在一条从 **wip-1** 指向 **wsp-1** 的相互作用记录（wip-1>wsp-1），并将其归类为“金标准”支架类别。该摘要描述哺乳动物 WASP 和 N-WASP 通过激活 Arp2/3 复合物参与肌动蛋白细胞骨架的重组和细胞调节。\n\n**生物学意义**：wip-1 与 wsp-1 之间的相互作用对于肌动蛋白细胞骨架的重组至关重要，",
+      "error": ""
+    }
+  ]
+}

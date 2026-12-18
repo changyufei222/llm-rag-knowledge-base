@@ -1,0 +1,27 @@
+[
+  {
+    "Set_No": "Set_1",
+    "PPI": "KLK7>CDSN",
+    "question": "What is reported about the interaction between KLK7 and CDSN? Summarize the biological significance concisely."
+  },
+  {
+    "Set_No": "Set_2",
+    "PPI": "MED15>sbp-1",
+    "question": "What is reported about the interaction between MED15 and sbp-1? Summarize the biological significance concisely."
+  },
+  {
+    "Set_No": "Set_3",
+    "PPI": "CET1>CEG1",
+    "question": "What is reported about the interaction between CET1 and CEG1? Summarize the biological significance concisely."
+  },
+  {
+    "Set_No": "Set_4",
+    "PPI": "Blos1>Rab11",
+    "question": "What is reported about the interaction between Blos1 and Rab11? Summarize the biological significance concisely."
+  },
+  {
+    "Set_No": "Set_5",
+    "PPI": "rev>DDX21",
+    "question": "What is reported about the interaction between rev and DDX21? Summarize the biological significance concisely."
+  }
+]

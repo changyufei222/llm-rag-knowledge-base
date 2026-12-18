@@ -1,0 +1,106 @@
+{
+  "summary": {
+    "samples": 12,
+    "answer_keyword_hit_rate_avg": 0.9722,
+    "source_hit_rate_avg": 1.0,
+    "avg_elapsed_s": 26.2392
+  },
+  "results": [
+    {
+      "row_id": 1,
+      "question": "What is reported about the interaction between KLK7 and CDSN? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 104.92,
+      "answer": "The interaction between KLK7 and CDSN results in the direct cleavage of CDSN, contributing to the degradation of corneodesmosomal proteins required for skin desquamation [1]. KLK5 can activate KLK7, enhancing this proteolytic activity [1]. This indicates a tightly regulated balance between proteases and inhibitors in skin desquamation [1]."
+    },
+    {
+      "row_id": 2,
+      "question": "What is reported about the interaction between MED15 and sbp-1? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 0.6667,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 16.98,
+      "answer": "The sterol regulatory element binding protein (SREBP) interacts with the ARC105/MED15 subunit to activate target genes involved in lipid homeostasis, including genes responsible for the desaturation of stearic acid to oleic acid [1]. Disruption of this interaction in *C. elegans* leads to impaired intestinal fat storage, infertility, decreased size, and slow locomotion, phenotypes that can be rescued by dietary oleic acid [1]."
+    },
+    {
+      "row_id": 3,
+      "question": "What is reported about the interaction between CET1 and CEG1? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 20.71,
+      "answer": "The CET1 gene encodes the beta subunit (RNA 5'-triphosphatase) of the yeast mRNA capping enzyme, which interacts with the alpha subunit (mRNA guanylyltransferase) encoded by the CEG1 gene to form the functional enzyme [1]. This interaction is crucial for yeast cell growth, as it enables proper mRNA processing and maturation [1]."
+    },
+    {
+      "row_id": 4,
+      "question": "What is reported about the interaction between Blos1 and Rab11? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 18.53,
+      "answer": "The interaction between Blos1 (a subunit of the BLOC-1 complex) and Rab11 is crucial for the biogenesis of lysosome-related organelles, specifically pigment granules, in *Drosophila melanogaster* [1]. This interaction is essential for normal eye pigmentation and glutamatergic transmission; its disruption leads to pigmentation defects and abnormal behavior [1]."
+    },
+    {
+      "row_id": 5,
+      "question": "What is reported about the interaction between rev and DDX21? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 25.49,
+      "answer": "The HIV-1 Rev protein interacts with DDX21, a DEAD/H box RNA helicase. This interaction is crucial for the nuclear export of underspliced HIV mRNAs, a key step in late-phase HIV replication [1]. Silencing DDX21 disrupts this process, affecting virus particle release and altering the levels and distribution of unspliced and spliced HIV mRNAs [1]."
+    },
+    {
+      "row_id": 6,
+      "question": "What is reported about the interaction between ASF1 and BDF1? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 16.69,
+      "answer": "ASF1 (a histone chaperone) interacts with BDF1 (a bromodomain factor of TFIID) [1]. This interaction links the transcription initiation factor TFIID to chromatin factors, enhancing its ability to initiate transcription from chromatin templates. The absence of either protein disrupts transcription, indicating the interaction is crucial for normal gene expression [1]."
+    },
+    {
+      "row_id": 7,
+      "question": "What is reported about the interaction between tan and Asx? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 18.96,
+      "answer": "Based solely on the provided evidence:\n\nThe interaction between Tantalus (TAN) and Additional sex combs (Asx) occurs at numerous euchromatic sites on polytene chromosomes in salivary glands [1]. This interaction does not affect homeotic genes but influences sensory organ development, suggesting it confers tissue-specific functions to Asx, with TAN potentially acting as a tissue-specific cofactor [1]."
+    },
+    {
+      "row_id": 8,
+      "question": "What is reported about the interaction between ABCC8 and KCNJ11? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 17.0,
+      "answer": "The N-terminal bundle of five transmembrane helices in SUR (ABCC8) specifically associates with KIR6.2 (KCNJ11) [1]. This interaction enhances the surface expression of KIR6.2 and activates otherwise nearly silent pores to function like native KATP channels [1]. It also modulates the gating of the potassium pore [1]."
+    },
+    {
+      "row_id": 9,
+      "question": "What is reported about the interaction between wip-1 and wsp-1? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 17.54,
+      "answer": "Based on the provided evidence:\n\nThe interaction between WIP-1 and WSP-1 in *C. elegans* is reported to be reciprocal, with each protein maintaining the levels of the other [1]. This interaction is crucial for reorganizing the actin cytoskeleton, which is essential for processes like cell motility and shape changes [1]. Biologically, disrupting this interaction results in embryonic lethality and specific defects in hypodermal cell migration, underscoring its critical role in the developmental process of ventral enclosure [1]."
+    },
+    {
+      "row_id": 10,
+      "question": "What is reported about the interaction between MSS116 and RPO41? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 20.66,
+      "answer": "The DEAD box protein Mss116p binds to the mitochondrial RNA polymerase RPO41, stabilizing it in a post-translocated state and enhancing its processivity [1]. This interaction lowers the concentration of nucleotide substrate needed for the polymerase to escape pausing, thereby increasing the efficiency of mitochondrial transcription [1]. Overexpression of either RPO41 or MSS116 can increase cell survival under stress conditions [1]."
+    },
+    {
+      "row_id": 11,
+      "question": "What is reported about the interaction between ytr and Tsp68C? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 19.64,
+      "answer": "Overexpression of Tsp68C suppresses abnormal hemocyte proliferation and differentiation caused by *ytr* mutations or overactive Ras/Raf/MAPK pathways in *Drosophila* larvae, indicating a crucial role for Tsp68C in regulating hematopoietic cell fate [1]. This effect is pathway-specific, as Tsp68C does not suppress overproliferation driven by constitutively active Jak [1]."
+    },
+    {
+      "row_id": 12,
+      "question": "What is reported about the interaction between SPC110 and CMD1? Summarize the biological significance concisely.",
+      "answer_keyword_hit_rate": 1.0,
+      "source_hit_rate": 1.0,
+      "elapsed_s": 17.75,
+      "answer": "Based solely on the provided evidence, the reported interaction and its biological significance are as follows:\n\nThe interaction between SPC110 and calmodulin (CaM/CMD1) is essential for proper spindle pole body (SPB) function. Mutations in *SPC110* that disrupt this binding lead to defective SPBs, resulting in abnormal metaphase spindles or broken spindles where one SPB detaches from the nuclear DNA. This failure causes improper DNA segregation, loss of viability, and lethal failure in cells [1]."
+    }
+  ]
+}

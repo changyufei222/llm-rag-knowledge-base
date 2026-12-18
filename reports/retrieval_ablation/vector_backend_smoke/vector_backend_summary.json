@@ -1,0 +1,10 @@
+{
+  "milvus": {
+    "rows": 2,
+    "ok_rows": 0,
+    "errors": 2,
+    "chunk_hit_rate": null,
+    "source_hit_rate": null,
+    "avg_latency_ms": 0.0
+  }
+}

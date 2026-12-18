@@ -1,0 +1,128 @@
+{
+  "chunking": {
+    "fixed_char": {
+      "chunk_count": 3,
+      "mean_chunk_chars": 84.333,
+      "max_chunk_chars": 96,
+      "parent_context_items": 0,
+      "requires_embeddings": false
+    },
+    "sentence_window": {
+      "chunk_count": 4,
+      "mean_chunk_chars": 140.5,
+      "max_chunk_chars": 175,
+      "parent_context_items": 0,
+      "requires_embeddings": false
+    },
+    "parent_child": {
+      "chunk_count": 4,
+      "mean_chunk_chars": 69.25,
+      "max_chunk_chars": 96,
+      "parent_context_items": 4,
+      "requires_embeddings": false
+    },
+    "semantic_breakpoint": {
+      "chunk_count": 4,
+      "mean_chunk_chars": 54.5,
+      "max_chunk_chars": 65,
+      "parent_context_items": 0,
+      "requires_embeddings": true
+    }
+  },
+  "query_rewrite": [
+    {
+      "query": "What is the binding evidence for INT-42?",
+      "mode": "single_rewrite",
+      "query_count": 1,
+      "rewritten_queries": [
+        "INT-42 What is the binding evidence for INT-42? binding interaction affinity evidence"
+      ],
+      "reason": "identifier preservation and relation-term normalization"
+    },
+    {
+      "query": "What is the binding evidence for INT-42?",
+      "mode": "multi_query",
+      "query_count": 3,
+      "rewritten_queries": [
+        "INT-42 What is the binding evidence for INT-42? binding interaction affinity evidence",
+        "What is the binding evidence for INT-42?",
+        "INT-42"
+      ],
+      "reason": "identifier preservation and relation-term normalization"
+    },
+    {
+      "query": "What is the binding evidence for INT-42?",
+      "mode": "query_decomposition",
+      "query_count": 3,
+      "rewritten_queries": [
+        "INT-42",
+        "binding interaction affinity evidence",
+        "INT-42 What is the binding evidence for INT-42? binding interaction affinity evidence"
+      ],
+      "reason": "identifier preservation and relation-term normalization"
+    },
+    {
+      "query": "PROT-7 structure and affinity",
+      "mode": "single_rewrite",
+      "query_count": 1,
+      "rewritten_queries": [
+        "PROT-7 PROT-7 structure and affinity binding affinity interaction evidence structural method resolution PDB evidence"
+      ],
+      "reason": "identifier preservation and relation-term normalization"
+    },
+    {
+      "query": "PROT-7 structure and affinity",
+      "mode": "multi_query",
+      "query_count": 3,
+      "rewritten_queries": [
+        "PROT-7 PROT-7 structure and affinity binding affinity interaction evidence structural method resolution PDB evidence",
+        "PROT-7 structure and affinity",
+        "PROT-7"
+      ],
+      "reason": "identifier preservation and relation-term normalization"
+    },
+    {
+      "query": "PROT-7 structure and affinity",
+      "mode": "query_decomposition",
+      "query_count": 3,
+      "rewritten_queries": [
+        "PROT-7",
+        "binding affinity interaction evidence structural method resolution PDB evidence",
+        "PROT-7 PROT-7 structure and affinity binding affinity interaction evidence structural method resolution PDB evidence"
+      ],
+      "reason": "identifier preservation and relation-term normalization"
+    },
+    {
+      "query": "interaction method for INT-42",
+      "mode": "single_rewrite",
+      "query_count": 1,
+      "rewritten_queries": [
+        "INT-42 interaction method for INT-42"
+      ],
+      "reason": "identifier preservation and relation-term normalization"
+    },
+    {
+      "query": "interaction method for INT-42",
+      "mode": "multi_query",
+      "query_count": 3,
+      "rewritten_queries": [
+        "INT-42 interaction method for INT-42",
+        "interaction method for INT-42",
+        "INT-42"
+      ],
+      "reason": "identifier preservation and relation-term normalization"
+    },
+    {
+      "query": "interaction method for INT-42",
+      "mode": "query_decomposition",
+      "query_count": 3,
+      "rewritten_queries": [
+        "INT-42",
+        "interaction method for INT-42",
+        "INT-42 interaction method for INT-42"
+      ],
+      "reason": "identifier preservation and relation-term normalization"
+    }
+  ],
+  "evaluation_scope": "offline structural comparison; retrieval quality uses the existing formal BM25/RRF evaluation runner"
+}

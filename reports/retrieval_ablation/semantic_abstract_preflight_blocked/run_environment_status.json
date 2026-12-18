@@ -1,0 +1,11 @@
+{
+  "pg_host": "localhost",
+  "pg_port": 5432,
+  "pg_db": "ragkb",
+  "pg_user": "ragkb",
+  "pg_table": "rag_documents_bge_m3",
+  "tcp_reachable": false,
+  "db_connectable": false,
+  "table_rows": null,
+  "error": "TCP connection to localhost:5432 failed before DB login."
+}
