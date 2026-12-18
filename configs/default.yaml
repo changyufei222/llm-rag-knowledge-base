@@ -1,0 +1,20 @@
+# Default configuration
+retrieval:
+  top_k: 6
+  rerank: false
+
+chunking:
+  chunk_size: 800
+  chunk_overlap: 120
+
+routing:
+  structured_threshold: 0.6
+
+eval:
+  dataset_path: ../data/eval_template.jsonl
+  output_dir: ../reports/latest
+  top_k: 5
+  answer_mode: openai
+  include_evidence: false
+  fail_on_error: false
+  max_rows:

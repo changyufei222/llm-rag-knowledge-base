@@ -1,0 +1,9 @@
+{
+  "dataset": "covunibind",
+  "rows": 50,
+  "ingest_csv": "llm-rag-knowledge-base\\data\\hf_covunibind_sample\\covunibind_covabdab_binding_ingest.csv",
+  "demo_queries_json": "llm-rag-knowledge-base\\data\\hf_covunibind_sample\\covunibind_covabdab_binding_demo_queries.json",
+  "preview_json": "llm-rag-knowledge-base\\data\\hf_covunibind_sample\\covunibind_covabdab_binding_preview.json",
+  "source_file": "data/covabdab_binding.parquet",
+  "hf_endpoint": "https://hf-mirror.com"
+}
