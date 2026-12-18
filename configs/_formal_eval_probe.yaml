@@ -1,0 +1,19 @@
+retrieval:
+  top_k: 6
+  rerank: false
+
+chunking:
+  chunk_size: 800
+  chunk_overlap: 120
+
+routing:
+  structured_threshold: 0.6
+
+eval:
+  dataset_path: ../data/eval_packs/formal_eval_pack.jsonl
+  output_dir: ../reports/formal_eval_probe/latest
+  top_k: 5
+  answer_mode: extractive
+  include_evidence: false
+  fail_on_error: false
+  max_rows: 10

@@ -1,0 +1,39 @@
+[project]
+name = "llm-rag-knowledge-base"
+version = "0.1.0"
+description = "RAG knowledge base (CLI) with LangGraph + pgvector"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+  "langgraph",
+  "httpx",
+  "fastapi",
+  "langchain-postgres",
+  "pgvector",
+  "psycopg[binary]",
+  "sqlalchemy",
+  "pydantic",
+  "python-docx",
+  "python-multipart",
+  "pypdf",
+  "python-dotenv",
+  "pyyaml",
+  "pandas",
+  "matplotlib",
+  "openai",
+  "FlagEmbedding",
+  "transformers<5",
+  "uvicorn",
+]
+
+[project.scripts]
+ragkb = "ragkb.cli:main"
+ragkb-api = "ragkb.api:run"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
